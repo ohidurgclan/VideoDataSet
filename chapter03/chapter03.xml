@@ -1,0 +1,3459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>29</id>
+      <size>305</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 22:53:55.932877+00:00</created>
+      <updated>2026-12-04 23:18:58.383581+00:00</updated>
+      <subset>Train</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>304</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>29</id>
+          <start>0</start>
+          <stop>304</stop>
+          <url>http://localhost:8080/api/jobs/29/dataset/export/api/jobs/29</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>marcer</username>
+        <email>ohidur36@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>marcer</username>
+        <email>ohidur36@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>patient</name>
+          <color>#ff0000</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>posture</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>standing
+sitting
+lying
+kneeling
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>movement</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>active
+minimal
+none
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>visibility</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>clear</default_value>
+              <values>clear
+partial
+poor</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>clip_state</name>
+          <color>#0000ff</color>
+          <type>tag</type>
+          <attributes>
+            <attribute>
+              <name>state</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>mobile</default_value>
+              <values>unclear
+mobile
+immobile</values>
+            </attribute>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>medium</default_value>
+              <values>high
+medium
+low</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-04 23:19:12.716280+00:00</dumped>
+    <original_size>
+      <width>1080</width>
+      <height>1080</height>
+    </original_size>
+  </meta>
+  <image id="0" name="frame_000000" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="442.98" ytl="317.87" xbr="480.00" ybr="411.06" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="1" name="frame_000001" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="441.52" ytl="317.87" xbr="480.00" ybr="414.34" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="2" name="frame_000002" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="440.07" ytl="317.87" xbr="480.00" ybr="417.62" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="3" name="frame_000003" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="438.62" ytl="317.87" xbr="480.00" ybr="420.89" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="4" name="frame_000004" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="437.16" ytl="317.87" xbr="480.00" ybr="424.17" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="5" name="frame_000005" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="435.71" ytl="317.87" xbr="480.00" ybr="427.45" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="6" name="frame_000006" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="434.25" ytl="317.87" xbr="480.00" ybr="430.72" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="7" name="frame_000007" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="432.80" ytl="317.87" xbr="480.00" ybr="434.00" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="8" name="frame_000008" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="430.25" ytl="319.79" xbr="477.45" ybr="435.91" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="9" name="frame_000009" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="427.69" ytl="321.70" xbr="474.89" ybr="437.83" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="10" name="frame_000010" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="425.14" ytl="323.62" xbr="472.34" ybr="439.74" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="11" name="frame_000011" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="422.59" ytl="325.53" xbr="469.79" ybr="441.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="12" name="frame_000012" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="421.74" ytl="325.53" xbr="468.94" ybr="441.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="13" name="frame_000013" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="420.89" ytl="325.53" xbr="468.08" ybr="441.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="14" name="frame_000014" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="420.03" ytl="325.53" xbr="467.23" ybr="441.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="15" name="frame_000015" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="414.93" ytl="325.53" xbr="464.68" ybr="447.62" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="16" name="frame_000016" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="409.83" ytl="325.53" xbr="462.13" ybr="453.58" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="17" name="frame_000017" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="404.73" ytl="325.53" xbr="459.57" ybr="459.54" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="18" name="frame_000018" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="394.85" ytl="325.53" xbr="459.57" ybr="467.83" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="19" name="frame_000019" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="384.96" ytl="325.53" xbr="459.57" ybr="476.12" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="20" name="frame_000020" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="375.08" ytl="325.53" xbr="459.57" ybr="484.41" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="21" name="frame_000021" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="365.20" ytl="325.53" xbr="459.57" ybr="492.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="22" name="frame_000022" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="361.63" ytl="326.30" xbr="456.00" ybr="493.47" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="23" name="frame_000023" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="358.05" ytl="327.06" xbr="452.43" ybr="494.23" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="24" name="frame_000024" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="354.48" ytl="327.83" xbr="448.85" ybr="495.00" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="25" name="frame_000025" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="350.90" ytl="328.60" xbr="445.28" ybr="495.76" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="26" name="frame_000026" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="347.33" ytl="329.36" xbr="441.70" ybr="496.53" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="27" name="frame_000027" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="344.78" ytl="330.21" xbr="439.15" ybr="497.38" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="28" name="frame_000028" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="342.22" ytl="331.06" xbr="436.60" ybr="498.23" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="29" name="frame_000029" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="339.67" ytl="331.92" xbr="434.04" ybr="499.08" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="30" name="frame_000030" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="339.67" ytl="333.62" xbr="434.04" ybr="500.79" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="31" name="frame_000031" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="339.67" ytl="335.32" xbr="434.04" ybr="502.49" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="32" name="frame_000032" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="339.67" ytl="337.02" xbr="434.04" ybr="504.19" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="33" name="frame_000033" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="342.54" ytl="340.85" xbr="436.92" ybr="508.02" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="34" name="frame_000034" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="345.41" ytl="344.68" xbr="439.79" ybr="511.85" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="35" name="frame_000035" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="348.29" ytl="348.51" xbr="442.66" ybr="515.68" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="36" name="frame_000036" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="351.16" ytl="352.34" xbr="445.53" ybr="519.51" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="37" name="frame_000037" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="345.92" ytl="352.34" xbr="445.53" ybr="524.75" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="38" name="frame_000038" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="340.69" ytl="352.34" xbr="445.53" ybr="529.99" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="39" name="frame_000039" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="335.45" ytl="352.34" xbr="445.53" ybr="535.23" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="40" name="frame_000040" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="330.21" ytl="352.34" xbr="445.53" ybr="540.47" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="41" name="frame_000041" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="324.98" ytl="352.34" xbr="445.53" ybr="545.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="42" name="frame_000042" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="319.74" ytl="352.34" xbr="445.53" ybr="550.94" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="43" name="frame_000043" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="314.51" ytl="352.34" xbr="445.53" ybr="556.18" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="44" name="frame_000044" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="309.27" ytl="352.34" xbr="445.53" ybr="561.42" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="45" name="frame_000045" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="304.04" ytl="352.34" xbr="445.53" ybr="566.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="46" name="frame_000046" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="298.80" ytl="352.34" xbr="445.53" ybr="571.90" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="47" name="frame_000047" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="300.40" ytl="355.53" xbr="447.13" ybr="575.09" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="48" name="frame_000048" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="301.99" ytl="358.72" xbr="448.72" ybr="578.28" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="49" name="frame_000049" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="303.59" ytl="361.92" xbr="450.32" ybr="581.47" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="50" name="frame_000050" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="305.18" ytl="365.11" xbr="451.92" ybr="584.67" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="51" name="frame_000051" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="306.71" ytl="368.17" xbr="453.45" ybr="587.73" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="52" name="frame_000052" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="308.25" ytl="371.23" xbr="454.98" ybr="590.79" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="53" name="frame_000053" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="309.78" ytl="374.30" xbr="456.51" ybr="593.86" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="54" name="frame_000054" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="311.31" ytl="377.36" xbr="458.04" ybr="596.92" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="55" name="frame_000055" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="312.84" ytl="380.43" xbr="459.57" ybr="599.98" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="56" name="frame_000056" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="309.02" ytl="378.72" xbr="462.35" ybr="619.77" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="57" name="frame_000057" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="305.19" ytl="377.02" xbr="465.12" ybr="639.56" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="58" name="frame_000058" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="301.37" ytl="375.31" xbr="467.89" ybr="659.34" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="59" name="frame_000059" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="297.55" ytl="373.61" xbr="470.66" ybr="679.13" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="60" name="frame_000060" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="293.72" ytl="371.90" xbr="473.43" ybr="698.91" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="61" name="frame_000061" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="289.90" ytl="370.20" xbr="476.20" ybr="718.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="62" name="frame_000062" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="292.88" ytl="370.20" xbr="479.18" ybr="718.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="63" name="frame_000063" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="295.86" ytl="370.20" xbr="482.16" ybr="718.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="64" name="frame_000064" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="298.84" ytl="370.20" xbr="485.14" ybr="718.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="65" name="frame_000065" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="308.20" ytl="374.88" xbr="494.50" ybr="723.38" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="66" name="frame_000066" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="317.56" ytl="379.56" xbr="503.86" ybr="728.06" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="67" name="frame_000067" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="326.92" ytl="384.24" xbr="513.22" ybr="732.74" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="68" name="frame_000068" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="341.60" ytl="393.18" xbr="527.90" ybr="741.68" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="69" name="frame_000069" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="356.28" ytl="402.12" xbr="542.58" ybr="750.62" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="70" name="frame_000070" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="362.99" ytl="407.22" xbr="549.28" ybr="755.72" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="71" name="frame_000071" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="369.69" ytl="412.33" xbr="555.99" ybr="760.83" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="72" name="frame_000072" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="376.39" ytl="417.43" xbr="562.69" ybr="765.93" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="73" name="frame_000073" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="383.09" ytl="422.54" xbr="569.39" ybr="771.04" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="74" name="frame_000074" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="385.65" ytl="451.90" xbr="653.00" ybr="800.40" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="75" name="frame_000075" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="388.20" ytl="481.26" xbr="736.60" ybr="829.76" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="76" name="frame_000076" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="405.43" ytl="496.58" xbr="753.83" ybr="845.08" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="77" name="frame_000077" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="422.67" ytl="511.90" xbr="771.07" ybr="860.40" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="78" name="frame_000078" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="439.90" ytl="527.22" xbr="788.30" ybr="875.72" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="79" name="frame_000079" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="457.14" ytl="542.54" xbr="805.54" ybr="891.04" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="80" name="frame_000080" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="475.02" ytl="550.62" xbr="852.77" ybr="899.12" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="81" name="frame_000081" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="492.91" ytl="558.71" xbr="900.00" ybr="907.21" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="82" name="frame_000082" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="510.80" ytl="566.79" xbr="947.24" ybr="915.29" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="83" name="frame_000083" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="517.18" ytl="578.92" xbr="953.62" ybr="927.42" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="84" name="frame_000084" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="523.57" ytl="591.05" xbr="960.01" ybr="939.55" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="85" name="frame_000085" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="536.33" ytl="585.90" xbr="972.77" ybr="976.57" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="86" name="frame_000086" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="542.08" ytl="591.65" xbr="978.52" ybr="982.32" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="87" name="frame_000087" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="547.82" ytl="597.39" xbr="984.26" ybr="988.06" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="88" name="frame_000088" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="554.63" ytl="607.18" xbr="991.07" ybr="997.85" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="89" name="frame_000089" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="561.44" ytl="616.97" xbr="997.88" ybr="1007.64" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="90" name="frame_000090" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="568.25" ytl="626.75" xbr="1004.69" ybr="1017.43" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="91" name="frame_000091" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="572.08" ytl="633.77" xbr="1008.52" ybr="1024.45" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="92" name="frame_000092" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="575.91" ytl="640.80" xbr="1012.35" ybr="1031.47" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="93" name="frame_000093" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="579.74" ytl="647.82" xbr="1016.18" ybr="1038.49" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="94" name="frame_000094" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="583.57" ytl="654.84" xbr="1020.01" ybr="1045.51" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="95" name="frame_000095" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="589.95" ytl="662.18" xbr="1026.39" ybr="1052.85" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="96" name="frame_000096" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="596.33" ytl="669.52" xbr="1032.77" ybr="1060.19" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="97" name="frame_000097" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="602.72" ytl="676.86" xbr="1039.15" ybr="1067.53" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="98" name="frame_000098" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.10" ytl="684.20" xbr="1045.54" ybr="1074.87" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="99" name="frame_000099" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="611.23" ytl="683.60" xbr="1047.66" ybr="1074.28" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="100" name="frame_000100" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="613.35" ytl="683.01" xbr="1049.79" ybr="1073.68" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="101" name="frame_000101" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="615.48" ytl="682.41" xbr="1051.92" ybr="1073.08" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="102" name="frame_000102" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="617.61" ytl="681.82" xbr="1054.05" ybr="1072.49" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="103" name="frame_000103" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="619.74" ytl="681.22" xbr="1056.18" ybr="1071.89" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="104" name="frame_000104" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="621.86" ytl="680.62" xbr="1058.30" ybr="1071.30" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="105" name="frame_000105" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="623.99" ytl="680.03" xbr="1060.43" ybr="1070.70" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="106" name="frame_000106" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="626.12" ytl="679.43" xbr="1062.56" ybr="1070.11" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="107" name="frame_000107" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="628.25" ytl="678.84" xbr="1064.69" ybr="1069.51" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="108" name="frame_000108" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="630.37" ytl="678.24" xbr="1066.81" ybr="1068.91" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="109" name="frame_000109" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="632.50" ytl="677.65" xbr="1068.94" ybr="1068.32" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="110" name="frame_000110" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="634.63" ytl="677.05" xbr="1071.07" ybr="1067.72" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="111" name="frame_000111" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="636.76" ytl="676.45" xbr="1073.20" ybr="1067.13" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="112" name="frame_000112" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="638.89" ytl="675.86" xbr="1075.32" ybr="1066.53" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="113" name="frame_000113" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="641.01" ytl="675.26" xbr="1077.45" ybr="1065.93" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="114" name="frame_000114" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="637.18" ytl="670.16" xbr="1073.62" ybr="1031.47" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="115" name="frame_000115" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="633.35" ytl="665.05" xbr="1069.79" ybr="997.01" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="116" name="frame_000116" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="629.52" ytl="659.94" xbr="1065.96" ybr="962.55" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="117" name="frame_000117" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="625.69" ytl="654.84" xbr="1062.13" ybr="928.09" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="118" name="frame_000118" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="621.86" ytl="649.73" xbr="1058.30" ybr="893.62" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="119" name="frame_000119" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="618.03" ytl="644.62" xbr="1054.47" ybr="859.16" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="120" name="frame_000120" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="624.74" ytl="609.19" xbr="1060.85" ybr="846.72" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="121" name="frame_000121" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="631.44" ytl="573.76" xbr="1067.24" ybr="834.28" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="122" name="frame_000122" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="638.14" ytl="538.33" xbr="1073.62" ybr="821.84" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="123" name="frame_000123" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="644.84" ytl="502.90" xbr="1080.00" ybr="809.40" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="124" name="frame_000124" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="644.33" ytl="501.37" xbr="1079.49" ybr="807.87" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="125" name="frame_000125" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="643.82" ytl="499.84" xbr="1078.98" ybr="806.34" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="126" name="frame_000126" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="643.31" ytl="498.30" xbr="1078.47" ybr="804.80" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="127" name="frame_000127" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="642.80" ytl="496.77" xbr="1077.96" ybr="803.27" z_order="0">
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="128" name="frame_000128" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="642.29" ytl="495.24" xbr="1077.45" ybr="801.74" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="129" name="frame_000129" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="638.89" ytl="506.31" xbr="1055.53" ybr="792.80" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="130" name="frame_000130" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="635.49" ytl="517.37" xbr="1033.62" ybr="783.86" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="131" name="frame_000131" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="632.09" ytl="528.43" xbr="1011.70" ybr="774.92" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="132" name="frame_000132" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="628.69" ytl="539.50" xbr="989.79" ybr="765.98" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="133" name="frame_000133" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="625.28" ytl="550.56" xbr="967.87" ybr="757.04" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="134" name="frame_000134" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="621.88" ytl="561.62" xbr="945.96" ybr="748.10" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="135" name="frame_000135" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="591.76" ytl="552.94" xbr="860.62" ybr="719.95" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="136" name="frame_000136" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="561.63" ytl="544.26" xbr="775.28" ybr="691.80" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="137" name="frame_000137" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="531.50" ytl="535.58" xbr="689.94" ybr="663.65" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="posture">unknown</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="138" name="frame_000138" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="501.37" ytl="526.90" xbr="604.60" ybr="635.50" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="139" name="frame_000139" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="471.25" ytl="518.22" xbr="795.32" ybr="704.70" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="140" name="frame_000140" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="471.25" ytl="518.22" xbr="629.40" ybr="704.70" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="141" name="frame_000141" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="470.73" ytl="513.37" xbr="628.89" ybr="699.84" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="142" name="frame_000142" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="470.22" ytl="508.52" xbr="628.38" ybr="694.99" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="143" name="frame_000143" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="469.71" ytl="503.67" xbr="627.87" ybr="690.14" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="144" name="frame_000144" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="469.20" ytl="498.82" xbr="627.36" ybr="685.29" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="145" name="frame_000145" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="468.69" ytl="493.96" xbr="626.85" ybr="680.44" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="146" name="frame_000146" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="467.41" ytl="484.60" xbr="625.57" ybr="671.08" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="147" name="frame_000147" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="466.14" ytl="475.24" xbr="624.29" ybr="661.72" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="148" name="frame_000148" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="464.86" ytl="465.88" xbr="623.02" ybr="652.36" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="149" name="frame_000149" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="465.50" ytl="451.84" xbr="623.65" ybr="692.90" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="150" name="frame_000150" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="466.14" ytl="437.79" xbr="624.29" ybr="733.43" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="151" name="frame_000151" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="466.78" ytl="423.75" xbr="624.93" ybr="773.97" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="152" name="frame_000152" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="467.41" ytl="409.71" xbr="625.57" ybr="814.51" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="153" name="frame_000153" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="474.22" ytl="402.90" xbr="632.38" ybr="807.70" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="154" name="frame_000154" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="481.03" ytl="396.09" xbr="639.19" ybr="800.90" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="155" name="frame_000155" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="487.84" ytl="389.28" xbr="645.99" ybr="794.09" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="156" name="frame_000156" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="500.61" ytl="381.31" xbr="658.76" ybr="786.11" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="157" name="frame_000157" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="513.37" ytl="373.33" xbr="671.53" ybr="778.13" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="158" name="frame_000158" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="526.14" ytl="365.35" xbr="684.29" ybr="770.15" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="159" name="frame_000159" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="538.90" ytl="357.37" xbr="697.06" ybr="762.17" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="160" name="frame_000160" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="551.25" ytl="356.52" xbr="709.40" ybr="744.32" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="161" name="frame_000161" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="563.59" ytl="355.67" xbr="721.74" ybr="726.46" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="162" name="frame_000162" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="575.93" ytl="354.82" xbr="734.08" ybr="708.60" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="163" name="frame_000163" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="581.03" ytl="352.05" xbr="739.19" ybr="705.83" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="164" name="frame_000164" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="586.14" ytl="349.28" xbr="744.29" ybr="703.07" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="165" name="frame_000165" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="591.25" ytl="346.52" xbr="749.40" ybr="700.30" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="166" name="frame_000166" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="596.35" ytl="343.75" xbr="754.51" ybr="697.54" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="167" name="frame_000167" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="601.46" ytl="340.99" xbr="759.61" ybr="694.77" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="168" name="frame_000168" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="606.57" ytl="338.22" xbr="764.72" ybr="692.00" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="169" name="frame_000169" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="606.75" ytl="337.86" xbr="764.90" ybr="684.62" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="170" name="frame_000170" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="606.93" ytl="337.49" xbr="765.08" ybr="677.23" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="171" name="frame_000171" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="607.11" ytl="337.13" xbr="765.27" ybr="669.85" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="172" name="frame_000172" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="607.29" ytl="336.76" xbr="765.45" ybr="662.46" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="173" name="frame_000173" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="607.48" ytl="336.40" xbr="765.63" ybr="655.07" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="174" name="frame_000174" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="607.66" ytl="336.03" xbr="765.81" ybr="647.69" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="175" name="frame_000175" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="607.84" ytl="335.67" xbr="766.00" ybr="640.30" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="176" name="frame_000176" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="608.02" ytl="335.30" xbr="766.18" ybr="632.92" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="177" name="frame_000177" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="608.21" ytl="334.94" xbr="766.36" ybr="625.53" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="178" name="frame_000178" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="608.39" ytl="334.57" xbr="766.54" ybr="618.14" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="179" name="frame_000179" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="608.57" ytl="334.21" xbr="766.73" ybr="610.76" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="180" name="frame_000180" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="608.75" ytl="333.84" xbr="766.91" ybr="603.37" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="181" name="frame_000181" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="608.94" ytl="333.48" xbr="767.09" ybr="595.99" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="182" name="frame_000182" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="588.60" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="183" name="frame_000183" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="582.38" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="184" name="frame_000184" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="576.15" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="185" name="frame_000185" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="569.93" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="186" name="frame_000186" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="563.70" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="187" name="frame_000187" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="557.48" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="188" name="frame_000188" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="551.25" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="189" name="frame_000189" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="545.03" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="190" name="frame_000190" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="767.27" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="191" name="frame_000191" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="762.76" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="192" name="frame_000192" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="758.25" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="193" name="frame_000193" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="753.74" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="194" name="frame_000194" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="749.23" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="195" name="frame_000195" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="744.72" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="196" name="frame_000196" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="740.20" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="197" name="frame_000197" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="735.69" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="198" name="frame_000198" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="731.18" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="199" name="frame_000199" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="726.67" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="200" name="frame_000200" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="722.16" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="201" name="frame_000201" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="717.65" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="202" name="frame_000202" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="713.13" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="203" name="frame_000203" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="708.62" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="204" name="frame_000204" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="704.11" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="205" name="frame_000205" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="699.60" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="206" name="frame_000206" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="699.60" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="207" name="frame_000207" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="699.60" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="208" name="frame_000208" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="699.60" ybr="538.80" z_order="0">
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="209" name="frame_000209" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="609.12" ytl="333.11" xbr="699.60" ybr="538.80" z_order="0">
+      <attribute name="visibility">poor</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">unclear</attribute>
+      <attribute name="confidence">low</attribute>
+    </tag>
+  </image>
+  <image id="210" name="frame_000210" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="429.12" ytl="322.90" xbr="534.90" ybr="632.00" z_order="0">
+      <attribute name="visibility">poor</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">unclear</attribute>
+      <attribute name="confidence">low</attribute>
+    </tag>
+  </image>
+  <image id="211" name="frame_000211" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="249.12" ytl="312.69" xbr="370.20" ybr="725.20" z_order="0">
+      <attribute name="visibility">poor</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">unclear</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="212" name="frame_000212" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="250.40" ytl="311.41" xbr="371.48" ybr="723.92" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="213" name="frame_000213" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="259.33" ytl="312.05" xbr="443.59" ybr="724.56" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="214" name="frame_000214" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="268.27" ytl="312.69" xbr="515.70" ybr="725.20" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="215" name="frame_000215" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="281.67" ytl="315.24" xbr="529.10" ybr="727.75" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="216" name="frame_000216" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="295.08" ytl="317.80" xbr="542.51" ybr="730.31" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="217" name="frame_000217" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="299.86" ytl="318.43" xbr="547.30" ybr="730.95" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="218" name="frame_000218" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="304.65" ytl="319.07" xbr="552.08" ybr="731.58" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="219" name="frame_000219" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="309.44" ytl="319.71" xbr="556.87" ybr="732.22" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="220" name="frame_000220" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="314.23" ytl="320.35" xbr="561.66" ybr="732.86" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="221" name="frame_000221" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="319.84" ytl="323.41" xbr="567.28" ybr="755.07" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="222" name="frame_000222" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="325.46" ytl="326.48" xbr="572.89" ybr="777.29" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="223" name="frame_000223" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="331.08" ytl="329.54" xbr="578.51" ybr="799.50" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="224" name="frame_000224" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="336.70" ytl="332.60" xbr="584.13" ybr="821.72" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="225" name="frame_000225" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="342.31" ytl="335.67" xbr="589.74" ybr="843.93" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="226" name="frame_000226" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="344.55" ytl="336.15" xbr="591.98" ybr="844.41" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="227" name="frame_000227" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="346.78" ytl="336.63" xbr="594.21" ybr="844.89" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="228" name="frame_000228" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="349.01" ytl="337.10" xbr="596.45" ybr="845.37" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="229" name="frame_000229" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="351.25" ytl="337.58" xbr="598.68" ybr="845.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="230" name="frame_000230" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="353.48" ytl="338.06" xbr="600.91" ybr="846.32" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="231" name="frame_000231" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="355.72" ytl="338.54" xbr="603.15" ybr="846.80" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="232" name="frame_000232" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="357.95" ytl="339.02" xbr="605.38" ybr="847.28" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="233" name="frame_000233" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="360.19" ytl="339.50" xbr="607.62" ybr="847.76" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="234" name="frame_000234" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="360.19" ytl="339.18" xbr="607.62" ybr="866.60" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="235" name="frame_000235" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="360.19" ytl="338.86" xbr="607.62" ybr="885.44" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="236" name="frame_000236" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="360.19" ytl="338.54" xbr="607.62" ybr="904.28" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="237" name="frame_000237" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="360.19" ytl="338.22" xbr="607.62" ybr="923.12" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="238" name="frame_000238" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="349.12" ytl="337.80" xbr="596.55" ybr="922.70" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="239" name="frame_000239" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="338.06" ytl="337.37" xbr="585.49" ybr="922.27" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="240" name="frame_000240" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="326.99" ytl="336.95" xbr="574.43" ybr="921.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="241" name="frame_000241" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="312.53" ytl="336.52" xbr="559.96" ybr="921.42" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="242" name="frame_000242" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="298.06" ytl="336.09" xbr="545.49" ybr="921.00" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="243" name="frame_000243" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="283.59" ytl="335.67" xbr="531.02" ybr="920.57" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="244" name="frame_000244" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="277.21" ytl="335.16" xbr="524.64" ybr="920.06" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="245" name="frame_000245" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="270.82" ytl="334.65" xbr="518.26" ybr="919.55" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="246" name="frame_000246" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="264.44" ytl="334.14" xbr="511.87" ybr="919.04" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="247" name="frame_000247" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="258.06" ytl="333.63" xbr="505.49" ybr="918.53" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="248" name="frame_000248" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="251.67" ytl="333.12" xbr="499.11" ybr="918.02" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="249" name="frame_000249" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="231.67" ytl="324.61" xbr="581.67" ybr="909.51" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="250" name="frame_000250" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="211.67" ytl="316.09" xbr="664.24" ybr="901.00" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="251" name="frame_000251" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="191.67" ytl="307.58" xbr="746.80" ybr="892.49" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="252" name="frame_000252" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="169.33" ytl="305.67" xbr="724.46" ybr="890.57" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="253" name="frame_000253" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="146.99" ytl="303.75" xbr="702.12" ybr="888.66" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="254" name="frame_000254" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="147.63" ytl="301.63" xbr="702.76" ybr="886.53" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="255" name="frame_000255" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="148.27" ytl="299.50" xbr="703.40" ybr="884.40" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="256" name="frame_000256" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="148.91" ytl="297.37" xbr="704.03" ybr="882.27" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="257" name="frame_000257" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="149.55" ytl="295.24" xbr="704.67" ybr="880.15" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="258" name="frame_000258" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="150.19" ytl="293.12" xbr="705.31" ybr="878.02" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="259" name="frame_000259" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="150.82" ytl="290.99" xbr="705.95" ybr="875.89" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="260" name="frame_000260" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="154.23" ytl="274.61" xbr="709.35" ybr="888.66" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="261" name="frame_000261" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="157.63" ytl="258.22" xbr="712.76" ybr="901.43" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="262" name="frame_000262" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="161.04" ytl="241.84" xbr="716.16" ybr="914.20" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="263" name="frame_000263" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="164.44" ytl="225.46" xbr="719.57" ybr="926.96" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="264" name="frame_000264" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="167.85" ytl="209.07" xbr="722.97" ybr="939.73" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="265" name="frame_000265" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="171.25" ytl="192.69" xbr="726.38" ybr="952.50" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="266" name="frame_000266" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="173.38" ytl="189.92" xbr="728.50" ybr="949.73" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="267" name="frame_000267" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="175.51" ytl="187.16" xbr="730.63" ybr="946.97" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="268" name="frame_000268" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="177.63" ytl="184.39" xbr="732.76" ybr="944.20" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="269" name="frame_000269" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="179.76" ytl="181.63" xbr="734.89" ybr="941.44" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="270" name="frame_000270" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="181.89" ytl="178.86" xbr="737.01" ybr="938.67" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="271" name="frame_000271" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="184.02" ytl="176.09" xbr="739.14" ybr="935.90" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="272" name="frame_000272" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="153.35" ytl="147.80" xbr="735.73" ybr="953.14" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="273" name="frame_000273" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="122.68" ytl="119.50" xbr="732.33" ybr="970.37" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="274" name="frame_000274" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="92.01" ytl="91.20" xbr="728.92" ybr="987.60" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="275" name="frame_000275" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="61.34" ytl="62.90" xbr="725.51" ybr="1004.83" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="276" name="frame_000276" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="30.67" ytl="34.61" xbr="722.11" ybr="1022.07" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="277" name="frame_000277" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="278" name="frame_000278" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="279" name="frame_000279" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="280" name="frame_000280" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="281" name="frame_000281" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="282" name="frame_000282" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="283" name="frame_000283" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="284" name="frame_000284" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+      <attribute name="posture">standing</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="285" name="frame_000285" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="718.70" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="286" name="frame_000286" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="711.78" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="287" name="frame_000287" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="704.86" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="288" name="frame_000288" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="697.94" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="289" name="frame_000289" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="691.02" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="290" name="frame_000290" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="684.09" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="291" name="frame_000291" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="677.17" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="292" name="frame_000292" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="670.25" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="293" name="frame_000293" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="663.33" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="294" name="frame_000294" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="656.41" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="295" name="frame_000295" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="649.49" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="296" name="frame_000296" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="642.57" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="297" name="frame_000297" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="635.65" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="298" name="frame_000298" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="628.73" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="299" name="frame_000299" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="621.81" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="300" name="frame_000300" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="614.88" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="301" name="frame_000301" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="607.96" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="302" name="frame_000302" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="601.04" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="303" name="frame_000303" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="594.12" ybr="1039.30" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+  <image id="304" name="frame_000304" width="1080" height="1080">
+    <box label="patient" source="manual" occluded="0" xtl="0.00" ytl="6.31" xbr="587.20" ybr="1039.30" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">active</attribute>
+    </box>
+    <tag label="clip_state" source="manual">
+      <attribute name="state">mobile</attribute>
+      <attribute name="confidence">medium</attribute>
+    </tag>
+  </image>
+</annotations>
