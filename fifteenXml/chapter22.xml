@@ -1,0 +1,3321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>49</id>
+      <size>681</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-19 05:18:46.997887+00:00</created>
+      <updated>2026-12-19 05:27:35.662423+00:00</updated>
+      <subset>Test</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>680</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>49</id>
+          <start>0</start>
+          <stop>680</stop>
+          <url>http://localhost:8080/api/jobs/49/dataset/export/api/jobs/49</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>marcer</username>
+        <email>ohidur36@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>marcer</username>
+        <email>ohidur36@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>patient</name>
+          <color>#ff0000</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>posture</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>standing
+sitting
+lying
+kneeling
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>movement</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>active
+minimal
+none
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>visibility</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>clear</default_value>
+              <values>clear
+partial
+poor</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>clip_state</name>
+          <color>#0000ff</color>
+          <type>tag</type>
+          <attributes>
+            <attribute>
+              <name>state</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>mobile</default_value>
+              <values>unclear
+mobile
+immobile</values>
+            </attribute>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>medium</default_value>
+              <values>high
+medium
+low</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-19 05:28:16.311414+00:00</dumped>
+    <original_size>
+      <width>1440</width>
+      <height>1080</height>
+    </original_size>
+  </meta>
+  <track id="0" label="patient" source="manual">
+    <box frame="38" keyframe="1" outside="0" occluded="0" xtl="1235.74" ytl="633.19" xbr="1323.83" ybr="870.64" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="39" keyframe="0" outside="0" occluded="0" xtl="1086.37" ytl="601.28" xbr="1208.30" ybr="838.72" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="40" keyframe="1" outside="0" occluded="0" xtl="937.00" ytl="569.36" xbr="1092.77" ybr="806.81" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="41" keyframe="0" outside="0" occluded="0" xtl="852.43" ytl="550.85" xbr="1008.19" ybr="788.30" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="42" keyframe="0" outside="0" occluded="0" xtl="767.85" ytl="532.34" xbr="923.62" ybr="769.79" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="43" keyframe="0" outside="0" occluded="0" xtl="683.28" ytl="513.83" xbr="839.04" ybr="751.28" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="44" keyframe="1" outside="0" occluded="0" xtl="598.70" ytl="495.32" xbr="754.47" ybr="732.77" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="45" keyframe="0" outside="0" occluded="0" xtl="557.85" ytl="487.02" xbr="693.83" ybr="724.47" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="46" keyframe="1" outside="0" occluded="0" xtl="517.00" ytl="478.72" xbr="633.19" ybr="716.17" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="47" keyframe="0" outside="0" occluded="0" xtl="481.26" ytl="468.94" xbr="597.45" ybr="706.38" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="48" keyframe="0" outside="0" occluded="0" xtl="445.51" ytl="459.15" xbr="561.70" ybr="696.60" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="49" keyframe="1" outside="0" occluded="0" xtl="409.77" ytl="449.36" xbr="525.96" ybr="686.81" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="50" keyframe="1" outside="0" occluded="0" xtl="344.70" ytl="431.46" xbr="444.26" ybr="611.46" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="51" keyframe="0" outside="0" occluded="0" xtl="311.51" ytl="420.61" xbr="411.06" ybr="600.61" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="52" keyframe="1" outside="0" occluded="0" xtl="278.32" ytl="409.76" xbr="377.87" ybr="589.76" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="53" keyframe="0" outside="0" occluded="0" xtl="254.70" ytl="405.29" xbr="354.26" ybr="585.29" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="54" keyframe="1" outside="0" occluded="0" xtl="231.08" ytl="400.83" xbr="330.64" ybr="580.83" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="55" keyframe="0" outside="0" occluded="0" xtl="203.64" ytl="391.89" xbr="303.19" ybr="571.89" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="56" keyframe="1" outside="0" occluded="0" xtl="176.19" ytl="382.96" xbr="275.74" ybr="562.96" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="57" keyframe="0" outside="0" occluded="0" xtl="177.89" ytl="379.55" xbr="277.45" ybr="559.55" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="58" keyframe="0" outside="0" occluded="0" xtl="179.59" ytl="376.15" xbr="279.15" ybr="556.15" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="59" keyframe="1" outside="0" occluded="0" xtl="181.30" ytl="372.74" xbr="280.85" ybr="552.74" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="60" keyframe="0" outside="0" occluded="0" xtl="185.44" ytl="367.64" xbr="285.00" ybr="547.64" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="61" keyframe="0" outside="0" occluded="0" xtl="189.59" ytl="362.53" xbr="289.15" ybr="542.53" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="62" keyframe="0" outside="0" occluded="0" xtl="193.74" ytl="357.42" xbr="293.30" ybr="537.42" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="63" keyframe="1" outside="0" occluded="0" xtl="197.89" ytl="352.32" xbr="297.45" ybr="532.32" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="64" keyframe="0" outside="0" occluded="0" xtl="205.87" ytl="346.89" xbr="305.43" ybr="526.89" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="65" keyframe="0" outside="0" occluded="0" xtl="213.85" ytl="341.47" xbr="313.40" ybr="521.47" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="66" keyframe="0" outside="0" occluded="0" xtl="221.83" ytl="336.04" xbr="321.38" ybr="516.04" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="67" keyframe="1" outside="0" occluded="0" xtl="229.81" ytl="330.61" xbr="329.36" ybr="510.61" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="68" keyframe="1" outside="0" occluded="0" xtl="227.30" ytl="301.30" xbr="395.70" ybr="431.50" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="69" keyframe="0" outside="0" occluded="0" xtl="229.85" ytl="301.09" xbr="398.25" ybr="431.29" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="70" keyframe="0" outside="0" occluded="0" xtl="232.41" ytl="300.87" xbr="400.81" ybr="431.07" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="71" keyframe="0" outside="0" occluded="0" xtl="234.96" ytl="300.66" xbr="403.36" ybr="430.86" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="72" keyframe="0" outside="0" occluded="0" xtl="237.51" ytl="300.45" xbr="405.91" ybr="430.65" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="73" keyframe="0" outside="0" occluded="0" xtl="240.07" ytl="300.24" xbr="408.47" ybr="430.44" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="74" keyframe="1" outside="0" occluded="0" xtl="242.62" ytl="300.02" xbr="411.02" ybr="430.22" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="75" keyframe="0" outside="0" occluded="0" xtl="251.56" ytl="301.73" xbr="419.96" ybr="431.93" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="76" keyframe="0" outside="0" occluded="0" xtl="260.49" ytl="303.43" xbr="428.89" ybr="433.63" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="77" keyframe="1" outside="0" occluded="0" xtl="269.43" ytl="305.13" xbr="437.83" ybr="435.33" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="78" keyframe="0" outside="0" occluded="0" xtl="280.92" ytl="321.09" xbr="449.32" ybr="451.29" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="79" keyframe="1" outside="0" occluded="0" xtl="292.41" ytl="337.04" xbr="460.81" ybr="467.24" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="80" keyframe="1" outside="0" occluded="0" xtl="314.11" ytl="344.71" xbr="482.51" ybr="529.80" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="81" keyframe="0" outside="0" occluded="0" xtl="324.32" ytl="349.81" xbr="492.72" ybr="534.91" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="82" keyframe="0" outside="0" occluded="0" xtl="334.54" ytl="354.92" xbr="502.94" ybr="540.01" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="83" keyframe="1" outside="0" occluded="0" xtl="344.75" ytl="360.02" xbr="513.15" ybr="545.12" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="84" keyframe="0" outside="0" occluded="0" xtl="350.71" ytl="362.15" xbr="519.11" ybr="547.25" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="85" keyframe="0" outside="0" occluded="0" xtl="356.66" ytl="364.28" xbr="525.06" ybr="549.37" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="86" keyframe="1" outside="0" occluded="0" xtl="362.62" ytl="366.41" xbr="531.02" ybr="551.50" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="87" keyframe="0" outside="0" occluded="0" xtl="366.45" ytl="367.68" xbr="534.85" ybr="552.78" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="88" keyframe="0" outside="0" occluded="0" xtl="370.28" ytl="368.96" xbr="538.68" ybr="554.05" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="89" keyframe="1" outside="0" occluded="0" xtl="374.11" ytl="370.24" xbr="542.51" ybr="555.33" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="90" keyframe="1" outside="0" occluded="0" xtl="374.11" ytl="414.90" xbr="542.51" ybr="511.90" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="91" keyframe="0" outside="0" occluded="0" xtl="390.71" ytl="415.54" xbr="559.11" ybr="512.54" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="92" keyframe="1" outside="0" occluded="0" xtl="407.30" ytl="416.18" xbr="575.70" ybr="513.18" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="93" keyframe="0" outside="0" occluded="0" xtl="410.50" ytl="411.71" xbr="578.90" ybr="508.71" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="94" keyframe="1" outside="0" occluded="0" xtl="413.69" ytl="407.24" xbr="582.09" ybr="504.24" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="95" keyframe="0" outside="0" occluded="0" xtl="414.54" ytl="407.24" xbr="582.94" ybr="504.24" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="96" keyframe="0" outside="0" occluded="0" xtl="415.39" ytl="407.24" xbr="583.79" ybr="504.24" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="97" keyframe="1" outside="0" occluded="0" xtl="416.24" ytl="407.24" xbr="584.64" ybr="504.24" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="98" keyframe="0" outside="0" occluded="0" xtl="417.09" ytl="404.26" xbr="585.49" ybr="501.26" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="99" keyframe="0" outside="0" occluded="0" xtl="417.94" ytl="401.28" xbr="586.34" ybr="498.28" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="100" keyframe="1" outside="0" occluded="0" xtl="418.79" ytl="398.31" xbr="587.19" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="101" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="397.99" xbr="587.19" ybr="494.99" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="102" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="397.67" xbr="587.19" ybr="494.67" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="103" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="397.35" xbr="587.19" ybr="494.35" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="104" keyframe="1" outside="0" occluded="0" xtl="418.79" ytl="397.03" xbr="587.19" ybr="494.03" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="105" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="397.60" xbr="587.19" ybr="494.60" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="106" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="398.16" xbr="587.19" ybr="495.16" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="107" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="398.73" xbr="587.19" ybr="495.73" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="108" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="399.30" xbr="587.19" ybr="496.30" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="109" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="399.87" xbr="587.19" ybr="496.87" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="110" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="400.43" xbr="587.19" ybr="497.43" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="111" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="401.00" xbr="587.19" ybr="498.00" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="112" keyframe="0" outside="0" occluded="0" xtl="418.79" ytl="401.57" xbr="587.19" ybr="498.57" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="113" keyframe="1" outside="0" occluded="0" xtl="418.79" ytl="402.14" xbr="587.19" ybr="499.14" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="114" keyframe="0" outside="0" occluded="0" xtl="419.22" ytl="404.26" xbr="587.62" ybr="501.26" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="115" keyframe="0" outside="0" occluded="0" xtl="419.65" ytl="406.39" xbr="588.05" ybr="503.39" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="116" keyframe="1" outside="0" occluded="0" xtl="420.07" ytl="408.52" xbr="588.47" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="117" keyframe="0" outside="0" occluded="0" xtl="420.90" ytl="408.52" xbr="588.65" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="118" keyframe="0" outside="0" occluded="0" xtl="421.74" ytl="408.52" xbr="588.84" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="119" keyframe="0" outside="0" occluded="0" xtl="422.57" ytl="408.52" xbr="589.02" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="120" keyframe="0" outside="0" occluded="0" xtl="423.40" ytl="408.52" xbr="589.20" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="121" keyframe="0" outside="0" occluded="0" xtl="424.24" ytl="408.52" xbr="589.38" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="122" keyframe="0" outside="0" occluded="0" xtl="425.07" ytl="408.52" xbr="589.57" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="123" keyframe="0" outside="0" occluded="0" xtl="425.90" ytl="408.52" xbr="589.75" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="124" keyframe="0" outside="0" occluded="0" xtl="426.74" ytl="408.52" xbr="589.93" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="125" keyframe="0" outside="0" occluded="0" xtl="427.57" ytl="408.52" xbr="590.11" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="126" keyframe="0" outside="0" occluded="0" xtl="428.40" ytl="408.52" xbr="590.30" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="127" keyframe="0" outside="0" occluded="0" xtl="429.24" ytl="408.52" xbr="590.48" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="128" keyframe="0" outside="0" occluded="0" xtl="430.07" ytl="408.52" xbr="590.66" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="129" keyframe="0" outside="0" occluded="0" xtl="430.90" ytl="408.52" xbr="590.84" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="130" keyframe="0" outside="0" occluded="0" xtl="431.74" ytl="408.52" xbr="591.02" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="131" keyframe="0" outside="0" occluded="0" xtl="432.57" ytl="408.52" xbr="591.21" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="132" keyframe="0" outside="0" occluded="0" xtl="433.40" ytl="408.52" xbr="591.39" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="133" keyframe="0" outside="0" occluded="0" xtl="434.24" ytl="408.52" xbr="591.57" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="134" keyframe="0" outside="0" occluded="0" xtl="435.07" ytl="408.52" xbr="591.75" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="135" keyframe="0" outside="0" occluded="0" xtl="435.90" ytl="408.52" xbr="591.94" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="136" keyframe="0" outside="0" occluded="0" xtl="436.74" ytl="408.52" xbr="592.12" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="137" keyframe="0" outside="0" occluded="0" xtl="437.57" ytl="408.52" xbr="592.30" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="138" keyframe="0" outside="0" occluded="0" xtl="438.40" ytl="408.52" xbr="592.48" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="139" keyframe="0" outside="0" occluded="0" xtl="439.24" ytl="408.52" xbr="592.67" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="140" keyframe="0" outside="0" occluded="0" xtl="440.07" ytl="408.52" xbr="592.85" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="141" keyframe="0" outside="0" occluded="0" xtl="440.90" ytl="408.52" xbr="593.03" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="142" keyframe="0" outside="0" occluded="0" xtl="441.74" ytl="408.52" xbr="593.21" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="143" keyframe="0" outside="0" occluded="0" xtl="442.57" ytl="408.52" xbr="593.40" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="144" keyframe="0" outside="0" occluded="0" xtl="443.40" ytl="408.52" xbr="593.58" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="145" keyframe="0" outside="0" occluded="0" xtl="444.24" ytl="408.52" xbr="593.76" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="146" keyframe="0" outside="0" occluded="0" xtl="445.07" ytl="408.52" xbr="593.94" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="147" keyframe="0" outside="0" occluded="0" xtl="445.90" ytl="408.52" xbr="594.13" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="148" keyframe="0" outside="0" occluded="0" xtl="446.73" ytl="408.52" xbr="594.31" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="149" keyframe="0" outside="0" occluded="0" xtl="447.57" ytl="408.52" xbr="594.49" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="150" keyframe="0" outside="0" occluded="0" xtl="448.40" ytl="408.52" xbr="594.67" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="151" keyframe="0" outside="0" occluded="0" xtl="449.23" ytl="408.52" xbr="594.85" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="152" keyframe="0" outside="0" occluded="0" xtl="450.07" ytl="408.52" xbr="595.04" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="153" keyframe="0" outside="0" occluded="0" xtl="450.90" ytl="408.52" xbr="595.22" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="154" keyframe="0" outside="0" occluded="0" xtl="451.73" ytl="408.52" xbr="595.40" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="155" keyframe="0" outside="0" occluded="0" xtl="452.57" ytl="408.52" xbr="595.58" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="156" keyframe="0" outside="0" occluded="0" xtl="453.40" ytl="408.52" xbr="595.77" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="157" keyframe="0" outside="0" occluded="0" xtl="454.23" ytl="408.52" xbr="595.95" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="158" keyframe="0" outside="0" occluded="0" xtl="455.07" ytl="408.52" xbr="596.13" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="159" keyframe="0" outside="0" occluded="0" xtl="455.90" ytl="408.52" xbr="596.31" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="160" keyframe="0" outside="0" occluded="0" xtl="456.73" ytl="408.52" xbr="596.50" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="161" keyframe="0" outside="0" occluded="0" xtl="457.57" ytl="408.52" xbr="596.68" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="162" keyframe="0" outside="0" occluded="0" xtl="458.40" ytl="408.52" xbr="596.86" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="163" keyframe="0" outside="0" occluded="0" xtl="459.23" ytl="408.52" xbr="597.04" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="164" keyframe="0" outside="0" occluded="0" xtl="460.07" ytl="408.52" xbr="597.23" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="165" keyframe="1" outside="0" occluded="0" xtl="460.90" ytl="408.52" xbr="597.41" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="166" keyframe="0" outside="0" occluded="0" xtl="461.16" ytl="408.52" xbr="597.66" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="167" keyframe="0" outside="0" occluded="0" xtl="461.41" ytl="408.52" xbr="597.92" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="168" keyframe="0" outside="0" occluded="0" xtl="461.67" ytl="408.52" xbr="598.17" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="169" keyframe="0" outside="0" occluded="0" xtl="461.92" ytl="408.52" xbr="598.43" ybr="505.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="170" keyframe="1" outside="0" occluded="0" xtl="462.18" ytl="408.52" xbr="598.68" ybr="505.52" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="171" keyframe="0" outside="0" occluded="0" xtl="461.91" ytl="408.40" xbr="598.41" ybr="505.40" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="172" keyframe="0" outside="0" occluded="0" xtl="461.64" ytl="408.29" xbr="598.14" ybr="505.29" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="173" keyframe="0" outside="0" occluded="0" xtl="461.36" ytl="408.17" xbr="597.87" ybr="505.17" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="174" keyframe="0" outside="0" occluded="0" xtl="461.09" ytl="408.06" xbr="597.60" ybr="505.06" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="175" keyframe="0" outside="0" occluded="0" xtl="460.82" ytl="407.94" xbr="597.33" ybr="504.94" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="176" keyframe="0" outside="0" occluded="0" xtl="460.55" ytl="407.82" xbr="597.06" ybr="504.82" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="177" keyframe="0" outside="0" occluded="0" xtl="460.28" ytl="407.71" xbr="596.79" ybr="504.71" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="178" keyframe="0" outside="0" occluded="0" xtl="460.01" ytl="407.59" xbr="596.52" ybr="504.59" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="179" keyframe="0" outside="0" occluded="0" xtl="459.74" ytl="407.48" xbr="596.25" ybr="504.47" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="180" keyframe="0" outside="0" occluded="0" xtl="459.47" ytl="407.36" xbr="595.98" ybr="504.36" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="181" keyframe="0" outside="0" occluded="0" xtl="459.20" ytl="407.24" xbr="595.71" ybr="504.24" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="182" keyframe="0" outside="0" occluded="0" xtl="458.93" ytl="407.13" xbr="595.43" ybr="504.13" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="183" keyframe="0" outside="0" occluded="0" xtl="458.66" ytl="407.01" xbr="595.16" ybr="504.01" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="184" keyframe="0" outside="0" occluded="0" xtl="458.39" ytl="406.90" xbr="594.89" ybr="503.89" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="185" keyframe="0" outside="0" occluded="0" xtl="458.11" ytl="406.78" xbr="594.62" ybr="503.78" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="186" keyframe="0" outside="0" occluded="0" xtl="457.84" ytl="406.66" xbr="594.35" ybr="503.66" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="187" keyframe="0" outside="0" occluded="0" xtl="457.57" ytl="406.55" xbr="594.08" ybr="503.55" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="188" keyframe="0" outside="0" occluded="0" xtl="457.30" ytl="406.43" xbr="593.81" ybr="503.43" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="189" keyframe="0" outside="0" occluded="0" xtl="457.03" ytl="406.31" xbr="593.54" ybr="503.31" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="190" keyframe="0" outside="0" occluded="0" xtl="456.76" ytl="406.20" xbr="593.27" ybr="503.20" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="191" keyframe="0" outside="0" occluded="0" xtl="456.49" ytl="406.08" xbr="593.00" ybr="503.08" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="192" keyframe="0" outside="0" occluded="0" xtl="456.22" ytl="405.97" xbr="592.73" ybr="502.97" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="193" keyframe="0" outside="0" occluded="0" xtl="455.95" ytl="405.85" xbr="592.46" ybr="502.85" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="194" keyframe="0" outside="0" occluded="0" xtl="455.68" ytl="405.73" xbr="592.19" ybr="502.73" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="195" keyframe="0" outside="0" occluded="0" xtl="455.41" ytl="405.62" xbr="591.91" ybr="502.62" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="196" keyframe="0" outside="0" occluded="0" xtl="455.14" ytl="405.50" xbr="591.64" ybr="502.50" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="197" keyframe="0" outside="0" occluded="0" xtl="454.87" ytl="405.39" xbr="591.37" ybr="502.39" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="198" keyframe="0" outside="0" occluded="0" xtl="454.59" ytl="405.27" xbr="591.10" ybr="502.27" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="199" keyframe="0" outside="0" occluded="0" xtl="454.32" ytl="405.15" xbr="590.83" ybr="502.15" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="200" keyframe="0" outside="0" occluded="0" xtl="454.05" ytl="405.04" xbr="590.56" ybr="502.04" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="201" keyframe="0" outside="0" occluded="0" xtl="453.78" ytl="404.92" xbr="590.29" ybr="501.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="202" keyframe="0" outside="0" occluded="0" xtl="453.51" ytl="404.81" xbr="590.02" ybr="501.81" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="203" keyframe="1" outside="0" occluded="0" xtl="453.24" ytl="404.69" xbr="589.75" ybr="501.69" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="204" keyframe="0" outside="0" occluded="0" xtl="448.90" ytl="402.14" xbr="585.41" ybr="499.14" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="205" keyframe="0" outside="0" occluded="0" xtl="444.56" ytl="399.58" xbr="581.07" ybr="496.58" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="206" keyframe="0" outside="0" occluded="0" xtl="440.22" ytl="397.03" xbr="576.73" ybr="494.03" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="207" keyframe="0" outside="0" occluded="0" xtl="435.88" ytl="394.48" xbr="572.39" ybr="491.48" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="208" keyframe="1" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="209" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="210" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="211" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="212" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="213" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="214" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="215" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="216" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="217" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="218" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="219" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="220" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="221" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="222" keyframe="0" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">kneeling</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="223" keyframe="1" outside="0" occluded="0" xtl="431.54" ytl="391.92" xbr="568.05" ybr="488.92" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="224" keyframe="0" outside="0" occluded="0" xtl="429.86" ytl="391.87" xbr="566.36" ybr="488.87" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="225" keyframe="0" outside="0" occluded="0" xtl="428.17" ytl="391.81" xbr="564.68" ybr="488.81" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="226" keyframe="0" outside="0" occluded="0" xtl="426.49" ytl="391.75" xbr="563.00" ybr="488.75" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="227" keyframe="0" outside="0" occluded="0" xtl="424.81" ytl="391.69" xbr="561.31" ybr="488.69" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="228" keyframe="0" outside="0" occluded="0" xtl="423.12" ytl="391.63" xbr="559.63" ybr="488.63" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="229" keyframe="0" outside="0" occluded="0" xtl="421.44" ytl="391.58" xbr="557.95" ybr="488.58" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="230" keyframe="0" outside="0" occluded="0" xtl="419.76" ytl="391.52" xbr="556.27" ybr="488.52" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="231" keyframe="0" outside="0" occluded="0" xtl="418.08" ytl="391.46" xbr="554.58" ybr="488.46" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="232" keyframe="0" outside="0" occluded="0" xtl="416.39" ytl="391.40" xbr="552.90" ybr="488.40" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="233" keyframe="0" outside="0" occluded="0" xtl="414.71" ytl="391.34" xbr="551.22" ybr="488.34" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="234" keyframe="0" outside="0" occluded="0" xtl="413.03" ytl="391.29" xbr="549.54" ybr="488.29" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="235" keyframe="0" outside="0" occluded="0" xtl="411.34" ytl="391.23" xbr="547.85" ybr="488.23" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="236" keyframe="0" outside="0" occluded="0" xtl="409.66" ytl="391.17" xbr="546.17" ybr="488.17" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="237" keyframe="0" outside="0" occluded="0" xtl="407.98" ytl="391.11" xbr="544.49" ybr="488.11" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="238" keyframe="0" outside="0" occluded="0" xtl="406.30" ytl="391.05" xbr="542.80" ybr="488.05" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="239" keyframe="0" outside="0" occluded="0" xtl="404.61" ytl="391.00" xbr="541.12" ybr="488.00" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="240" keyframe="0" outside="0" occluded="0" xtl="402.93" ytl="390.94" xbr="539.44" ybr="487.94" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="241" keyframe="0" outside="0" occluded="0" xtl="401.25" ytl="390.88" xbr="537.76" ybr="487.88" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="242" keyframe="0" outside="0" occluded="0" xtl="399.56" ytl="390.82" xbr="536.07" ybr="487.82" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="243" keyframe="0" outside="0" occluded="0" xtl="397.88" ytl="390.76" xbr="534.39" ybr="487.76" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="244" keyframe="0" outside="0" occluded="0" xtl="396.20" ytl="390.71" xbr="532.71" ybr="487.71" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="245" keyframe="1" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="246" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="247" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="248" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="249" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="250" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="251" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="252" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="253" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="254" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="255" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="256" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="257" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="258" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="259" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="260" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="261" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="262" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="263" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="264" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="265" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="266" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="267" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="268" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="269" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="270" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="271" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="272" keyframe="1" outside="0" occluded="0" xtl="394.52" ytl="390.65" xbr="531.02" ybr="487.65" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="273" keyframe="0" outside="0" occluded="0" xtl="395.44" ytl="391.06" xbr="531.94" ybr="488.06" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="274" keyframe="0" outside="0" occluded="0" xtl="396.35" ytl="391.47" xbr="532.86" ybr="488.47" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="275" keyframe="0" outside="0" occluded="0" xtl="397.27" ytl="391.87" xbr="533.78" ybr="488.87" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="276" keyframe="0" outside="0" occluded="0" xtl="398.19" ytl="392.28" xbr="534.70" ybr="489.28" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="277" keyframe="0" outside="0" occluded="0" xtl="399.11" ytl="392.69" xbr="535.62" ybr="489.69" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="278" keyframe="0" outside="0" occluded="0" xtl="400.03" ytl="393.10" xbr="536.54" ybr="490.10" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="279" keyframe="0" outside="0" occluded="0" xtl="400.95" ytl="393.51" xbr="537.46" ybr="490.51" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="280" keyframe="0" outside="0" occluded="0" xtl="401.87" ytl="393.92" xbr="538.38" ybr="490.92" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="281" keyframe="0" outside="0" occluded="0" xtl="402.79" ytl="394.33" xbr="539.30" ybr="491.32" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="282" keyframe="0" outside="0" occluded="0" xtl="403.71" ytl="394.73" xbr="540.22" ybr="491.73" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="283" keyframe="0" outside="0" occluded="0" xtl="404.63" ytl="395.14" xbr="541.13" ybr="492.14" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="284" keyframe="0" outside="0" occluded="0" xtl="405.55" ytl="395.55" xbr="542.05" ybr="492.55" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="285" keyframe="0" outside="0" occluded="0" xtl="406.47" ytl="395.96" xbr="542.97" ybr="492.96" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="286" keyframe="0" outside="0" occluded="0" xtl="407.38" ytl="396.37" xbr="543.89" ybr="493.37" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="287" keyframe="0" outside="0" occluded="0" xtl="408.30" ytl="396.78" xbr="544.81" ybr="493.78" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="288" keyframe="0" outside="0" occluded="0" xtl="409.22" ytl="397.18" xbr="545.73" ybr="494.18" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="289" keyframe="0" outside="0" occluded="0" xtl="410.14" ytl="397.59" xbr="546.65" ybr="494.59" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="290" keyframe="0" outside="0" occluded="0" xtl="411.06" ytl="398.00" xbr="547.57" ybr="495.00" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="291" keyframe="0" outside="0" occluded="0" xtl="411.98" ytl="398.41" xbr="548.49" ybr="495.41" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="292" keyframe="0" outside="0" occluded="0" xtl="412.90" ytl="398.82" xbr="549.41" ybr="495.82" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="293" keyframe="0" outside="0" occluded="0" xtl="413.82" ytl="399.23" xbr="550.33" ybr="496.23" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="294" keyframe="0" outside="0" occluded="0" xtl="414.74" ytl="399.64" xbr="551.25" ybr="496.64" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="295" keyframe="0" outside="0" occluded="0" xtl="415.66" ytl="400.04" xbr="552.16" ybr="497.04" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="296" keyframe="0" outside="0" occluded="0" xtl="416.58" ytl="400.45" xbr="553.08" ybr="497.45" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="297" keyframe="1" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="298" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="299" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="300" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="301" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="302" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="303" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="304" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="305" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="306" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="307" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="308" keyframe="1" outside="0" occluded="0" xtl="417.50" ytl="400.86" xbr="554.00" ybr="497.86" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="309" keyframe="0" outside="0" occluded="0" xtl="416.67" ytl="400.67" xbr="553.17" ybr="497.67" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="310" keyframe="0" outside="0" occluded="0" xtl="415.84" ytl="400.48" xbr="552.34" ybr="497.48" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="311" keyframe="0" outside="0" occluded="0" xtl="415.01" ytl="400.29" xbr="551.51" ybr="497.29" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="312" keyframe="0" outside="0" occluded="0" xtl="414.18" ytl="400.10" xbr="550.68" ybr="497.10" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="313" keyframe="0" outside="0" occluded="0" xtl="413.35" ytl="399.90" xbr="549.85" ybr="496.90" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="314" keyframe="0" outside="0" occluded="0" xtl="412.52" ytl="399.71" xbr="549.02" ybr="496.71" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="315" keyframe="0" outside="0" occluded="0" xtl="411.69" ytl="399.52" xbr="548.19" ybr="496.52" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="316" keyframe="0" outside="0" occluded="0" xtl="410.86" ytl="399.33" xbr="547.36" ybr="496.33" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="317" keyframe="0" outside="0" occluded="0" xtl="410.03" ytl="399.14" xbr="546.53" ybr="496.14" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="318" keyframe="0" outside="0" occluded="0" xtl="409.20" ytl="398.95" xbr="545.70" ybr="495.95" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="319" keyframe="0" outside="0" occluded="0" xtl="408.37" ytl="398.76" xbr="544.87" ybr="495.75" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="320" keyframe="0" outside="0" occluded="0" xtl="407.54" ytl="398.56" xbr="544.04" ybr="495.56" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="321" keyframe="0" outside="0" occluded="0" xtl="406.71" ytl="398.37" xbr="543.22" ybr="495.37" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="322" keyframe="0" outside="0" occluded="0" xtl="405.88" ytl="398.18" xbr="542.39" ybr="495.18" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="323" keyframe="0" outside="0" occluded="0" xtl="405.05" ytl="397.99" xbr="541.56" ybr="494.99" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="324" keyframe="0" outside="0" occluded="0" xtl="404.22" ytl="397.80" xbr="540.73" ybr="494.80" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="325" keyframe="0" outside="0" occluded="0" xtl="403.39" ytl="397.61" xbr="539.90" ybr="494.61" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="326" keyframe="0" outside="0" occluded="0" xtl="402.56" ytl="397.42" xbr="539.07" ybr="494.41" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="327" keyframe="0" outside="0" occluded="0" xtl="401.73" ytl="397.22" xbr="538.24" ybr="494.22" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="328" keyframe="1" outside="0" occluded="0" xtl="400.90" ytl="397.03" xbr="537.41" ybr="494.03" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="329" keyframe="0" outside="0" occluded="0" xtl="400.72" ytl="397.07" xbr="537.22" ybr="494.07" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="330" keyframe="0" outside="0" occluded="0" xtl="400.53" ytl="397.11" xbr="537.04" ybr="494.10" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="331" keyframe="0" outside="0" occluded="0" xtl="400.35" ytl="397.14" xbr="536.86" ybr="494.14" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="332" keyframe="0" outside="0" occluded="0" xtl="400.17" ytl="397.18" xbr="536.68" ybr="494.18" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="333" keyframe="0" outside="0" occluded="0" xtl="399.99" ytl="397.21" xbr="536.49" ybr="494.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="334" keyframe="0" outside="0" occluded="0" xtl="399.80" ytl="397.25" xbr="536.31" ybr="494.25" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="335" keyframe="0" outside="0" occluded="0" xtl="399.62" ytl="397.29" xbr="536.13" ybr="494.29" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="336" keyframe="0" outside="0" occluded="0" xtl="399.44" ytl="397.32" xbr="535.95" ybr="494.32" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="337" keyframe="0" outside="0" occluded="0" xtl="399.26" ytl="397.36" xbr="535.76" ybr="494.36" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="338" keyframe="0" outside="0" occluded="0" xtl="399.07" ytl="397.40" xbr="535.58" ybr="494.40" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="339" keyframe="0" outside="0" occluded="0" xtl="398.89" ytl="397.43" xbr="535.40" ybr="494.43" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="340" keyframe="0" outside="0" occluded="0" xtl="398.71" ytl="397.47" xbr="535.22" ybr="494.47" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="341" keyframe="0" outside="0" occluded="0" xtl="398.53" ytl="397.51" xbr="535.04" ybr="494.51" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="342" keyframe="0" outside="0" occluded="0" xtl="398.35" ytl="397.54" xbr="534.85" ybr="494.54" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="343" keyframe="0" outside="0" occluded="0" xtl="398.16" ytl="397.58" xbr="534.67" ybr="494.58" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="344" keyframe="0" outside="0" occluded="0" xtl="397.98" ytl="397.62" xbr="534.49" ybr="494.62" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="345" keyframe="0" outside="0" occluded="0" xtl="397.80" ytl="397.65" xbr="534.31" ybr="494.65" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="346" keyframe="0" outside="0" occluded="0" xtl="397.62" ytl="397.69" xbr="534.12" ybr="494.69" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="347" keyframe="0" outside="0" occluded="0" xtl="397.43" ytl="397.73" xbr="533.94" ybr="494.72" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="348" keyframe="0" outside="0" occluded="0" xtl="397.25" ytl="397.76" xbr="533.76" ybr="494.76" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="349" keyframe="0" outside="0" occluded="0" xtl="397.07" ytl="397.80" xbr="533.58" ybr="494.80" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="350" keyframe="0" outside="0" occluded="0" xtl="396.89" ytl="397.83" xbr="533.39" ybr="494.83" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="351" keyframe="0" outside="0" occluded="0" xtl="396.70" ytl="397.87" xbr="533.21" ybr="494.87" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="352" keyframe="0" outside="0" occluded="0" xtl="396.52" ytl="397.91" xbr="533.03" ybr="494.91" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="353" keyframe="0" outside="0" occluded="0" xtl="396.34" ytl="397.94" xbr="532.85" ybr="494.94" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="354" keyframe="0" outside="0" occluded="0" xtl="396.16" ytl="397.98" xbr="532.66" ybr="494.98" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="355" keyframe="0" outside="0" occluded="0" xtl="395.97" ytl="398.02" xbr="532.48" ybr="495.02" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="356" keyframe="0" outside="0" occluded="0" xtl="395.79" ytl="398.05" xbr="532.30" ybr="495.05" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="357" keyframe="0" outside="0" occluded="0" xtl="395.61" ytl="398.09" xbr="532.12" ybr="495.09" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="358" keyframe="0" outside="0" occluded="0" xtl="395.43" ytl="398.13" xbr="531.94" ybr="495.13" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="359" keyframe="0" outside="0" occluded="0" xtl="395.25" ytl="398.16" xbr="531.75" ybr="495.16" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="360" keyframe="0" outside="0" occluded="0" xtl="395.06" ytl="398.20" xbr="531.57" ybr="495.20" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="361" keyframe="0" outside="0" occluded="0" xtl="394.88" ytl="398.24" xbr="531.39" ybr="495.24" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="362" keyframe="0" outside="0" occluded="0" xtl="394.70" ytl="398.27" xbr="531.21" ybr="495.27" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="363" keyframe="1" outside="0" occluded="0" xtl="394.52" ytl="398.31" xbr="531.02" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="364" keyframe="0" outside="0" occluded="0" xtl="393.88" ytl="398.31" xbr="530.39" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="365" keyframe="0" outside="0" occluded="0" xtl="393.24" ytl="398.31" xbr="529.75" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="366" keyframe="0" outside="0" occluded="0" xtl="392.60" ytl="398.31" xbr="529.11" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="367" keyframe="0" outside="0" occluded="0" xtl="391.96" ytl="398.31" xbr="528.47" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="368" keyframe="0" outside="0" occluded="0" xtl="391.32" ytl="398.31" xbr="527.83" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="369" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="398.31" xbr="527.19" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="370" keyframe="0" outside="0" occluded="0" xtl="390.05" ytl="398.31" xbr="526.56" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="371" keyframe="0" outside="0" occluded="0" xtl="389.41" ytl="398.31" xbr="525.92" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="372" keyframe="0" outside="0" occluded="0" xtl="388.77" ytl="398.31" xbr="525.28" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="373" keyframe="0" outside="0" occluded="0" xtl="388.13" ytl="398.31" xbr="524.64" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="374" keyframe="0" outside="0" occluded="0" xtl="387.49" ytl="398.31" xbr="524.00" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="375" keyframe="0" outside="0" occluded="0" xtl="386.86" ytl="398.31" xbr="523.36" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="376" keyframe="0" outside="0" occluded="0" xtl="386.22" ytl="398.31" xbr="522.73" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="377" keyframe="0" outside="0" occluded="0" xtl="385.58" ytl="398.31" xbr="522.09" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="378" keyframe="0" outside="0" occluded="0" xtl="384.94" ytl="398.31" xbr="521.45" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="379" keyframe="0" outside="0" occluded="0" xtl="384.30" ytl="398.31" xbr="520.81" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="380" keyframe="0" outside="0" occluded="0" xtl="383.66" ytl="398.31" xbr="520.17" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="381" keyframe="0" outside="0" occluded="0" xtl="383.03" ytl="398.31" xbr="519.53" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="382" keyframe="0" outside="0" occluded="0" xtl="382.39" ytl="398.31" xbr="518.90" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="383" keyframe="0" outside="0" occluded="0" xtl="381.75" ytl="398.31" xbr="518.26" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="384" keyframe="0" outside="0" occluded="0" xtl="381.11" ytl="398.31" xbr="517.62" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="385" keyframe="0" outside="0" occluded="0" xtl="380.47" ytl="398.31" xbr="516.98" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="386" keyframe="0" outside="0" occluded="0" xtl="379.83" ytl="398.31" xbr="516.34" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="387" keyframe="0" outside="0" occluded="0" xtl="379.20" ytl="398.31" xbr="515.70" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="388" keyframe="0" outside="0" occluded="0" xtl="378.56" ytl="398.31" xbr="515.07" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="389" keyframe="1" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="390" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="391" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="392" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="393" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="394" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="395" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="396" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="397" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="398" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="399" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="400" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="401" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="402" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="403" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="404" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="405" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="406" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="407" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="408" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="409" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="410" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="411" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="412" keyframe="0" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="413" keyframe="1" outside="0" occluded="0" xtl="377.92" ytl="398.31" xbr="514.43" ybr="495.31" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="414" keyframe="0" outside="0" occluded="0" xtl="379.47" ytl="398.49" xbr="515.98" ybr="495.49" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="415" keyframe="0" outside="0" occluded="0" xtl="381.02" ytl="398.67" xbr="517.53" ybr="495.67" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="416" keyframe="0" outside="0" occluded="0" xtl="382.57" ytl="398.86" xbr="519.08" ybr="495.86" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="417" keyframe="0" outside="0" occluded="0" xtl="384.12" ytl="399.04" xbr="520.63" ybr="496.04" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="418" keyframe="0" outside="0" occluded="0" xtl="385.67" ytl="399.22" xbr="522.18" ybr="496.22" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="419" keyframe="0" outside="0" occluded="0" xtl="387.22" ytl="399.40" xbr="523.73" ybr="496.40" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="420" keyframe="0" outside="0" occluded="0" xtl="388.77" ytl="399.58" xbr="525.28" ybr="496.58" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="421" keyframe="0" outside="0" occluded="0" xtl="390.32" ytl="399.77" xbr="526.83" ybr="496.77" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="422" keyframe="0" outside="0" occluded="0" xtl="391.87" ytl="399.95" xbr="528.38" ybr="496.95" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="423" keyframe="0" outside="0" occluded="0" xtl="393.42" ytl="400.13" xbr="529.93" ybr="497.13" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="424" keyframe="0" outside="0" occluded="0" xtl="394.97" ytl="400.31" xbr="531.48" ybr="497.31" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="425" keyframe="0" outside="0" occluded="0" xtl="396.52" ytl="400.50" xbr="533.03" ybr="497.50" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="426" keyframe="0" outside="0" occluded="0" xtl="398.07" ytl="400.68" xbr="534.58" ybr="497.68" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="427" keyframe="1" outside="0" occluded="0" xtl="399.62" ytl="400.86" xbr="536.13" ybr="497.86" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="428" keyframe="0" outside="0" occluded="0" xtl="396.11" ytl="398.31" xbr="532.62" ybr="495.31" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="429" keyframe="0" outside="0" occluded="0" xtl="392.60" ytl="395.75" xbr="529.11" ybr="492.75" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="430" keyframe="0" outside="0" occluded="0" xtl="389.09" ytl="393.20" xbr="525.60" ybr="490.20" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="431" keyframe="1" outside="0" occluded="0" xtl="385.58" ytl="390.65" xbr="522.09" ybr="487.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="432" keyframe="0" outside="0" occluded="0" xtl="385.67" ytl="389.97" xbr="522.17" ybr="487.67" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="433" keyframe="0" outside="0" occluded="0" xtl="385.75" ytl="389.29" xbr="522.26" ybr="487.69" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="434" keyframe="0" outside="0" occluded="0" xtl="385.84" ytl="388.60" xbr="522.34" ybr="487.71" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="435" keyframe="0" outside="0" occluded="0" xtl="385.92" ytl="387.92" xbr="522.43" ybr="487.73" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="436" keyframe="0" outside="0" occluded="0" xtl="386.01" ytl="387.24" xbr="522.51" ybr="487.75" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="437" keyframe="0" outside="0" occluded="0" xtl="386.09" ytl="386.56" xbr="522.60" ybr="487.78" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="438" keyframe="0" outside="0" occluded="0" xtl="386.18" ytl="385.88" xbr="522.68" ybr="487.80" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="439" keyframe="0" outside="0" occluded="0" xtl="386.26" ytl="385.20" xbr="522.77" ybr="487.82" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="440" keyframe="0" outside="0" occluded="0" xtl="386.35" ytl="384.52" xbr="522.85" ybr="487.84" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="441" keyframe="0" outside="0" occluded="0" xtl="386.43" ytl="383.84" xbr="522.94" ybr="487.86" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="442" keyframe="0" outside="0" occluded="0" xtl="386.52" ytl="383.16" xbr="523.02" ybr="487.88" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="443" keyframe="0" outside="0" occluded="0" xtl="386.60" ytl="382.47" xbr="523.11" ybr="487.90" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="444" keyframe="0" outside="0" occluded="0" xtl="386.69" ytl="381.79" xbr="523.19" ybr="487.92" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="445" keyframe="0" outside="0" occluded="0" xtl="386.77" ytl="381.11" xbr="523.28" ybr="487.95" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="446" keyframe="0" outside="0" occluded="0" xtl="386.86" ytl="380.43" xbr="523.36" ybr="487.97" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="447" keyframe="0" outside="0" occluded="0" xtl="386.94" ytl="379.75" xbr="523.45" ybr="487.99" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="448" keyframe="0" outside="0" occluded="0" xtl="387.03" ytl="379.07" xbr="523.53" ybr="488.01" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="449" keyframe="0" outside="0" occluded="0" xtl="387.11" ytl="378.39" xbr="523.62" ybr="488.03" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="450" keyframe="0" outside="0" occluded="0" xtl="387.20" ytl="377.71" xbr="523.70" ybr="488.05" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="451" keyframe="0" outside="0" occluded="0" xtl="387.28" ytl="377.02" xbr="523.79" ybr="488.07" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="452" keyframe="0" outside="0" occluded="0" xtl="387.37" ytl="376.34" xbr="523.88" ybr="488.09" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="453" keyframe="0" outside="0" occluded="0" xtl="387.45" ytl="375.66" xbr="523.96" ybr="488.12" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="454" keyframe="0" outside="0" occluded="0" xtl="387.54" ytl="374.98" xbr="524.05" ybr="488.14" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="455" keyframe="0" outside="0" occluded="0" xtl="387.62" ytl="374.30" xbr="524.13" ybr="488.16" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="456" keyframe="0" outside="0" occluded="0" xtl="387.71" ytl="373.62" xbr="524.22" ybr="488.18" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="457" keyframe="0" outside="0" occluded="0" xtl="387.79" ytl="372.94" xbr="524.30" ybr="488.20" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="458" keyframe="0" outside="0" occluded="0" xtl="387.88" ytl="372.26" xbr="524.39" ybr="488.22" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="459" keyframe="0" outside="0" occluded="0" xtl="387.96" ytl="371.57" xbr="524.47" ybr="488.24" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="460" keyframe="0" outside="0" occluded="0" xtl="388.05" ytl="370.89" xbr="524.56" ybr="488.26" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="461" keyframe="0" outside="0" occluded="0" xtl="388.13" ytl="370.21" xbr="524.64" ybr="488.29" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="462" keyframe="0" outside="0" occluded="0" xtl="388.22" ytl="369.53" xbr="524.73" ybr="488.31" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="463" keyframe="0" outside="0" occluded="0" xtl="388.30" ytl="368.85" xbr="524.81" ybr="488.33" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="464" keyframe="0" outside="0" occluded="0" xtl="388.39" ytl="368.17" xbr="524.90" ybr="488.35" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="465" keyframe="0" outside="0" occluded="0" xtl="388.47" ytl="367.49" xbr="524.98" ybr="488.37" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="466" keyframe="0" outside="0" occluded="0" xtl="388.56" ytl="366.81" xbr="525.07" ybr="488.39" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="467" keyframe="0" outside="0" occluded="0" xtl="388.64" ytl="366.13" xbr="525.15" ybr="488.41" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="468" keyframe="0" outside="0" occluded="0" xtl="388.73" ytl="365.44" xbr="525.24" ybr="488.44" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="469" keyframe="0" outside="0" occluded="0" xtl="388.81" ytl="364.76" xbr="525.32" ybr="488.46" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="470" keyframe="0" outside="0" occluded="0" xtl="388.90" ytl="364.08" xbr="525.41" ybr="488.48" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="471" keyframe="0" outside="0" occluded="0" xtl="388.98" ytl="363.40" xbr="525.49" ybr="488.50" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="472" keyframe="0" outside="0" occluded="0" xtl="389.07" ytl="362.72" xbr="525.58" ybr="488.52" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="473" keyframe="0" outside="0" occluded="0" xtl="389.15" ytl="362.04" xbr="525.66" ybr="488.54" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="474" keyframe="0" outside="0" occluded="0" xtl="389.24" ytl="361.36" xbr="525.75" ybr="488.56" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="475" keyframe="0" outside="0" occluded="0" xtl="389.32" ytl="360.68" xbr="525.83" ybr="488.58" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="476" keyframe="0" outside="0" occluded="0" xtl="389.41" ytl="359.99" xbr="525.92" ybr="488.61" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="477" keyframe="0" outside="0" occluded="0" xtl="389.50" ytl="359.31" xbr="526.00" ybr="488.63" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="478" keyframe="0" outside="0" occluded="0" xtl="389.58" ytl="358.63" xbr="526.09" ybr="488.65" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="479" keyframe="0" outside="0" occluded="0" xtl="389.67" ytl="357.95" xbr="526.17" ybr="488.67" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="480" keyframe="0" outside="0" occluded="0" xtl="389.75" ytl="357.27" xbr="526.26" ybr="488.69" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="481" keyframe="0" outside="0" occluded="0" xtl="389.84" ytl="356.59" xbr="526.34" ybr="488.71" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="482" keyframe="0" outside="0" occluded="0" xtl="389.92" ytl="355.91" xbr="526.43" ybr="488.73" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="483" keyframe="0" outside="0" occluded="0" xtl="390.01" ytl="355.23" xbr="526.51" ybr="488.75" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="484" keyframe="0" outside="0" occluded="0" xtl="390.09" ytl="354.54" xbr="526.60" ybr="488.78" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="485" keyframe="0" outside="0" occluded="0" xtl="390.18" ytl="353.86" xbr="526.68" ybr="488.80" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="486" keyframe="0" outside="0" occluded="0" xtl="390.26" ytl="353.18" xbr="526.77" ybr="488.82" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="487" keyframe="0" outside="0" occluded="0" xtl="390.35" ytl="352.50" xbr="526.85" ybr="488.84" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="488" keyframe="0" outside="0" occluded="0" xtl="390.43" ytl="351.82" xbr="526.94" ybr="488.86" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="489" keyframe="0" outside="0" occluded="0" xtl="390.52" ytl="351.14" xbr="527.02" ybr="488.88" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="490" keyframe="0" outside="0" occluded="0" xtl="390.60" ytl="350.46" xbr="527.11" ybr="488.90" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="491" keyframe="1" outside="0" occluded="0" xtl="390.69" ytl="349.78" xbr="527.19" ybr="488.92" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="492" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="348.02" xbr="527.19" ybr="487.17" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="493" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="346.27" xbr="527.19" ybr="485.41" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="494" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="344.51" xbr="527.19" ybr="483.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="495" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="342.75" xbr="527.19" ybr="481.90" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="496" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="341.00" xbr="527.19" ybr="480.15" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="497" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="339.24" xbr="527.19" ybr="478.39" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="498" keyframe="0" outside="0" occluded="0" xtl="390.69" ytl="337.49" xbr="527.19" ybr="476.64" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="499" keyframe="1" outside="0" occluded="0" xtl="390.69" ytl="335.73" xbr="527.19" ybr="474.88" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="500" keyframe="0" outside="0" occluded="0" xtl="391.96" ytl="332.54" xbr="528.47" ybr="471.69" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="501" keyframe="0" outside="0" occluded="0" xtl="393.24" ytl="329.35" xbr="529.75" ybr="468.50" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="502" keyframe="0" outside="0" occluded="0" xtl="394.52" ytl="326.16" xbr="531.02" ybr="465.31" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="503" keyframe="1" outside="0" occluded="0" xtl="395.79" ytl="322.97" xbr="532.30" ybr="462.12" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="504" keyframe="0" outside="0" occluded="0" xtl="396.89" ytl="320.96" xbr="533.40" ybr="460.11" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="505" keyframe="0" outside="0" occluded="0" xtl="397.98" ytl="318.96" xbr="534.49" ybr="458.10" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="506" keyframe="0" outside="0" occluded="0" xtl="399.08" ytl="316.95" xbr="535.58" ybr="456.10" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="507" keyframe="0" outside="0" occluded="0" xtl="400.17" ytl="314.94" xbr="536.68" ybr="454.09" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="508" keyframe="0" outside="0" occluded="0" xtl="401.26" ytl="312.94" xbr="537.77" ybr="452.09" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="509" keyframe="0" outside="0" occluded="0" xtl="402.36" ytl="310.93" xbr="538.87" ybr="450.08" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="510" keyframe="1" outside="0" occluded="0" xtl="403.45" ytl="308.92" xbr="539.96" ybr="448.07" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="511" keyframe="0" outside="0" occluded="0" xtl="404.36" ytl="307.65" xbr="540.87" ybr="446.80" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="512" keyframe="0" outside="0" occluded="0" xtl="405.28" ytl="306.37" xbr="541.78" ybr="445.52" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="513" keyframe="0" outside="0" occluded="0" xtl="406.19" ytl="305.10" xbr="542.70" ybr="444.24" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="514" keyframe="0" outside="0" occluded="0" xtl="407.10" ytl="303.82" xbr="543.61" ybr="442.97" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="515" keyframe="0" outside="0" occluded="0" xtl="408.01" ytl="302.54" xbr="544.52" ybr="441.69" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="516" keyframe="0" outside="0" occluded="0" xtl="408.92" ytl="301.27" xbr="545.43" ybr="440.41" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="517" keyframe="1" outside="0" occluded="0" xtl="409.84" ytl="299.99" xbr="546.34" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="518" keyframe="0" outside="0" occluded="0" xtl="410.16" ytl="299.99" xbr="546.66" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="519" keyframe="0" outside="0" occluded="0" xtl="410.47" ytl="299.99" xbr="546.98" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="520" keyframe="0" outside="0" occluded="0" xtl="410.79" ytl="299.99" xbr="547.30" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="521" keyframe="0" outside="0" occluded="0" xtl="411.11" ytl="299.99" xbr="547.62" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="522" keyframe="0" outside="0" occluded="0" xtl="411.43" ytl="299.99" xbr="547.94" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="523" keyframe="0" outside="0" occluded="0" xtl="411.75" ytl="299.99" xbr="548.26" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="524" keyframe="0" outside="0" occluded="0" xtl="412.07" ytl="299.99" xbr="548.58" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="525" keyframe="0" outside="0" occluded="0" xtl="412.39" ytl="299.99" xbr="548.90" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="526" keyframe="0" outside="0" occluded="0" xtl="412.71" ytl="299.99" xbr="549.22" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="527" keyframe="0" outside="0" occluded="0" xtl="413.03" ytl="299.99" xbr="549.54" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="528" keyframe="0" outside="0" occluded="0" xtl="413.35" ytl="299.99" xbr="549.85" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="529" keyframe="0" outside="0" occluded="0" xtl="413.67" ytl="299.99" xbr="550.17" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="530" keyframe="0" outside="0" occluded="0" xtl="413.99" ytl="299.99" xbr="550.49" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="531" keyframe="0" outside="0" occluded="0" xtl="414.30" ytl="299.99" xbr="550.81" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="532" keyframe="0" outside="0" occluded="0" xtl="414.62" ytl="299.99" xbr="551.13" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="533" keyframe="0" outside="0" occluded="0" xtl="414.94" ytl="299.99" xbr="551.45" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="534" keyframe="0" outside="0" occluded="0" xtl="415.26" ytl="299.99" xbr="551.77" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="535" keyframe="0" outside="0" occluded="0" xtl="415.58" ytl="299.99" xbr="552.09" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="536" keyframe="0" outside="0" occluded="0" xtl="415.90" ytl="299.99" xbr="552.41" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="537" keyframe="0" outside="0" occluded="0" xtl="416.22" ytl="299.99" xbr="552.73" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="538" keyframe="0" outside="0" occluded="0" xtl="416.54" ytl="299.99" xbr="553.05" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="539" keyframe="0" outside="0" occluded="0" xtl="416.86" ytl="299.99" xbr="553.37" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="540" keyframe="0" outside="0" occluded="0" xtl="417.18" ytl="299.99" xbr="553.68" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="541" keyframe="0" outside="0" occluded="0" xtl="417.50" ytl="299.99" xbr="554.00" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="542" keyframe="0" outside="0" occluded="0" xtl="417.81" ytl="299.99" xbr="554.32" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="543" keyframe="0" outside="0" occluded="0" xtl="418.13" ytl="299.99" xbr="554.64" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="544" keyframe="0" outside="0" occluded="0" xtl="418.45" ytl="299.99" xbr="554.96" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="545" keyframe="1" outside="0" occluded="0" xtl="418.77" ytl="299.99" xbr="555.28" ybr="439.14" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="546" keyframe="0" outside="0" occluded="0" xtl="419.73" ytl="304.78" xbr="556.24" ybr="443.92" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="547" keyframe="0" outside="0" occluded="0" xtl="420.69" ytl="309.56" xbr="557.19" ybr="448.71" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="548" keyframe="0" outside="0" occluded="0" xtl="421.64" ytl="314.35" xbr="558.15" ybr="453.50" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="549" keyframe="1" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="458.29" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="550" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="461.48" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="551" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="464.66" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="552" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="467.85" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="553" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="471.04" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="554" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="474.23" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="555" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="477.42" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="556" keyframe="0" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="480.61" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="557" keyframe="1" outside="0" occluded="0" xtl="422.60" ytl="319.14" xbr="559.11" ybr="483.80" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="558" keyframe="0" outside="0" occluded="0" xtl="422.94" ytl="319.24" xbr="559.45" ybr="483.90" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="559" keyframe="0" outside="0" occluded="0" xtl="423.27" ytl="319.34" xbr="559.78" ybr="484.00" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="560" keyframe="0" outside="0" occluded="0" xtl="423.61" ytl="319.44" xbr="560.12" ybr="484.10" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="561" keyframe="0" outside="0" occluded="0" xtl="423.95" ytl="319.54" xbr="560.45" ybr="484.20" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="562" keyframe="0" outside="0" occluded="0" xtl="424.28" ytl="319.64" xbr="560.79" ybr="484.30" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="563" keyframe="0" outside="0" occluded="0" xtl="424.62" ytl="319.74" xbr="561.12" ybr="484.40" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="564" keyframe="0" outside="0" occluded="0" xtl="424.95" ytl="319.84" xbr="561.46" ybr="484.51" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="565" keyframe="0" outside="0" occluded="0" xtl="425.29" ytl="319.94" xbr="561.80" ybr="484.61" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="566" keyframe="0" outside="0" occluded="0" xtl="425.62" ytl="320.04" xbr="562.13" ybr="484.71" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="567" keyframe="0" outside="0" occluded="0" xtl="425.96" ytl="320.15" xbr="562.47" ybr="484.81" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="568" keyframe="0" outside="0" occluded="0" xtl="426.30" ytl="320.25" xbr="562.80" ybr="484.91" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="569" keyframe="0" outside="0" occluded="0" xtl="426.63" ytl="320.35" xbr="563.14" ybr="485.01" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="570" keyframe="0" outside="0" occluded="0" xtl="426.97" ytl="320.45" xbr="563.48" ybr="485.11" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="571" keyframe="0" outside="0" occluded="0" xtl="427.30" ytl="320.55" xbr="563.81" ybr="485.21" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="572" keyframe="0" outside="0" occluded="0" xtl="427.64" ytl="320.65" xbr="564.15" ybr="485.31" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="573" keyframe="0" outside="0" occluded="0" xtl="427.98" ytl="320.75" xbr="564.48" ybr="485.41" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="574" keyframe="0" outside="0" occluded="0" xtl="428.31" ytl="320.85" xbr="564.82" ybr="485.51" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="575" keyframe="0" outside="0" occluded="0" xtl="428.65" ytl="320.95" xbr="565.16" ybr="485.61" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="576" keyframe="0" outside="0" occluded="0" xtl="428.98" ytl="321.05" xbr="565.49" ybr="485.72" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="577" keyframe="0" outside="0" occluded="0" xtl="429.32" ytl="321.15" xbr="565.83" ybr="485.82" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="578" keyframe="0" outside="0" occluded="0" xtl="429.66" ytl="321.25" xbr="566.16" ybr="485.92" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="579" keyframe="0" outside="0" occluded="0" xtl="429.99" ytl="321.36" xbr="566.50" ybr="486.02" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="580" keyframe="0" outside="0" occluded="0" xtl="430.33" ytl="321.46" xbr="566.84" ybr="486.12" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="581" keyframe="0" outside="0" occluded="0" xtl="430.66" ytl="321.56" xbr="567.17" ybr="486.22" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="582" keyframe="0" outside="0" occluded="0" xtl="431.00" ytl="321.66" xbr="567.51" ybr="486.32" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="583" keyframe="0" outside="0" occluded="0" xtl="431.34" ytl="321.76" xbr="567.84" ybr="486.42" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="584" keyframe="0" outside="0" occluded="0" xtl="431.67" ytl="321.86" xbr="568.18" ybr="486.52" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="585" keyframe="0" outside="0" occluded="0" xtl="432.01" ytl="321.96" xbr="568.52" ybr="486.62" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="586" keyframe="0" outside="0" occluded="0" xtl="432.34" ytl="322.06" xbr="568.85" ybr="486.72" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="587" keyframe="0" outside="0" occluded="0" xtl="432.68" ytl="322.16" xbr="569.19" ybr="486.82" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="588" keyframe="0" outside="0" occluded="0" xtl="433.02" ytl="322.26" xbr="569.52" ybr="486.92" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="589" keyframe="0" outside="0" occluded="0" xtl="433.35" ytl="322.36" xbr="569.86" ybr="487.03" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="590" keyframe="0" outside="0" occluded="0" xtl="433.69" ytl="322.46" xbr="570.20" ybr="487.13" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="591" keyframe="0" outside="0" occluded="0" xtl="434.02" ytl="322.56" xbr="570.53" ybr="487.23" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="592" keyframe="0" outside="0" occluded="0" xtl="434.36" ytl="322.67" xbr="570.87" ybr="487.33" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="593" keyframe="0" outside="0" occluded="0" xtl="434.70" ytl="322.77" xbr="571.20" ybr="487.43" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="594" keyframe="0" outside="0" occluded="0" xtl="435.03" ytl="322.87" xbr="571.54" ybr="487.53" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="595" keyframe="1" outside="0" occluded="0" xtl="435.37" ytl="322.97" xbr="571.87" ybr="487.63" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="596" keyframe="0" outside="0" occluded="0" xtl="436.22" ytl="316.58" xbr="572.73" ybr="481.25" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="597" keyframe="0" outside="0" occluded="0" xtl="437.07" ytl="310.20" xbr="573.58" ybr="474.86" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="598" keyframe="1" outside="0" occluded="0" xtl="437.92" ytl="303.82" xbr="574.43" ybr="468.48" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="599" keyframe="0" outside="0" occluded="0" xtl="438.75" ytl="303.69" xbr="575.26" ybr="468.35" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="600" keyframe="0" outside="0" occluded="0" xtl="439.58" ytl="303.56" xbr="576.09" ybr="468.23" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="601" keyframe="0" outside="0" occluded="0" xtl="440.41" ytl="303.44" xbr="576.92" ybr="468.10" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="602" keyframe="0" outside="0" occluded="0" xtl="441.24" ytl="303.31" xbr="577.75" ybr="467.97" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="603" keyframe="0" outside="0" occluded="0" xtl="442.07" ytl="303.18" xbr="578.58" ybr="467.84" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="604" keyframe="0" outside="0" occluded="0" xtl="442.90" ytl="303.05" xbr="579.41" ybr="467.71" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="605" keyframe="0" outside="0" occluded="0" xtl="443.73" ytl="302.92" xbr="580.24" ybr="467.59" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="606" keyframe="0" outside="0" occluded="0" xtl="444.56" ytl="302.80" xbr="581.07" ybr="467.46" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="607" keyframe="0" outside="0" occluded="0" xtl="445.39" ytl="302.67" xbr="581.90" ybr="467.33" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="608" keyframe="0" outside="0" occluded="0" xtl="446.22" ytl="302.54" xbr="582.73" ybr="467.20" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="609" keyframe="0" outside="0" occluded="0" xtl="447.05" ytl="302.41" xbr="583.56" ybr="467.08" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="610" keyframe="0" outside="0" occluded="0" xtl="447.88" ytl="302.29" xbr="584.39" ybr="466.95" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="611" keyframe="0" outside="0" occluded="0" xtl="448.71" ytl="302.16" xbr="585.22" ybr="466.82" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="612" keyframe="0" outside="0" occluded="0" xtl="449.54" ytl="302.03" xbr="586.05" ybr="466.69" z_order="0">
+      <attribute name="posture">standing</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="613" keyframe="1" outside="0" occluded="0" xtl="450.37" ytl="301.90" xbr="586.88" ybr="466.57" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="614" keyframe="0" outside="0" occluded="0" xtl="449.54" ytl="301.27" xbr="586.05" ybr="465.93" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="615" keyframe="0" outside="0" occluded="0" xtl="448.71" ytl="300.63" xbr="585.22" ybr="465.29" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="616" keyframe="0" outside="0" occluded="0" xtl="447.88" ytl="299.99" xbr="584.39" ybr="464.65" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="617" keyframe="0" outside="0" occluded="0" xtl="447.05" ytl="299.35" xbr="583.56" ybr="464.01" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="618" keyframe="0" outside="0" occluded="0" xtl="446.22" ytl="298.71" xbr="582.73" ybr="463.37" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="619" keyframe="0" outside="0" occluded="0" xtl="445.39" ytl="298.07" xbr="581.90" ybr="462.74" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="620" keyframe="0" outside="0" occluded="0" xtl="444.56" ytl="297.44" xbr="581.07" ybr="462.10" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="621" keyframe="0" outside="0" occluded="0" xtl="443.73" ytl="296.80" xbr="580.24" ybr="461.46" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="622" keyframe="0" outside="0" occluded="0" xtl="442.90" ytl="296.16" xbr="579.41" ybr="460.82" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="623" keyframe="1" outside="0" occluded="0" xtl="442.07" ytl="295.52" xbr="578.58" ybr="460.18" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="624" keyframe="0" outside="0" occluded="0" xtl="448.69" ytl="295.31" xbr="585.19" ybr="459.97" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="625" keyframe="0" outside="0" occluded="0" xtl="455.30" ytl="295.09" xbr="591.81" ybr="459.76" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="626" keyframe="1" outside="0" occluded="0" xtl="461.92" ytl="294.88" xbr="598.43" ybr="459.54" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="627" keyframe="0" outside="0" occluded="0" xtl="464.73" ytl="295.46" xbr="601.24" ybr="460.12" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="628" keyframe="0" outside="0" occluded="0" xtl="467.54" ytl="296.03" xbr="604.04" ybr="460.69" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="629" keyframe="0" outside="0" occluded="0" xtl="470.35" ytl="296.61" xbr="606.85" ybr="461.27" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="630" keyframe="0" outside="0" occluded="0" xtl="473.15" ytl="297.18" xbr="609.66" ybr="461.84" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="631" keyframe="1" outside="0" occluded="0" xtl="475.96" ytl="297.75" xbr="612.47" ybr="462.42" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="632" keyframe="0" outside="0" occluded="0" xtl="479.42" ytl="298.21" xbr="615.93" ybr="462.87" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="633" keyframe="0" outside="0" occluded="0" xtl="482.87" ytl="298.67" xbr="619.38" ybr="463.33" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="634" keyframe="0" outside="0" occluded="0" xtl="486.33" ytl="299.12" xbr="622.84" ybr="463.78" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="635" keyframe="1" outside="0" occluded="0" xtl="489.79" ytl="299.58" xbr="626.29" ybr="464.24" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="636" keyframe="0" outside="0" occluded="0" xtl="483.56" ytl="299.29" xbr="620.07" ybr="463.95" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="637" keyframe="0" outside="0" occluded="0" xtl="477.34" ytl="299.00" xbr="613.84" ybr="463.66" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="638" keyframe="1" outside="0" occluded="0" xtl="471.11" ytl="298.71" xbr="607.62" ybr="463.37" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="639" keyframe="0" outside="0" occluded="0" xtl="479.41" ytl="299.35" xbr="615.92" ybr="464.01" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="640" keyframe="1" outside="0" occluded="0" xtl="487.71" ytl="299.99" xbr="624.22" ybr="464.65" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="641" keyframe="1" outside="0" occluded="0" xtl="498.35" ytl="289.35" xbr="634.85" ybr="454.01" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="642" keyframe="0" outside="0" occluded="0" xtl="501.33" ytl="294.03" xbr="637.83" ybr="458.69" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="643" keyframe="1" outside="0" occluded="0" xtl="504.30" ytl="298.71" xbr="640.81" ybr="463.38" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="644" keyframe="0" outside="0" occluded="0" xtl="510.26" ytl="295.95" xbr="646.77" ybr="460.61" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="645" keyframe="1" outside="0" occluded="0" xtl="516.22" ytl="293.18" xbr="652.73" ybr="457.84" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="646" keyframe="1" outside="0" occluded="0" xtl="510.69" ytl="292.33" xbr="647.19" ybr="456.99" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="647" keyframe="0" outside="0" occluded="0" xtl="512.98" ytl="291.82" xbr="649.49" ybr="456.48" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="648" keyframe="0" outside="0" occluded="0" xtl="515.28" ytl="291.31" xbr="651.79" ybr="455.97" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="649" keyframe="0" outside="0" occluded="0" xtl="517.58" ytl="290.80" xbr="654.09" ybr="455.46" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="650" keyframe="0" outside="0" occluded="0" xtl="519.88" ytl="290.29" xbr="656.39" ybr="454.95" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="651" keyframe="1" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="652" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="653" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="654" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="655" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="656" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="657" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="658" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="659" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="660" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="661" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="662" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="663" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="664" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="665" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="666" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="667" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="668" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="669" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="670" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="671" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="672" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="673" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="674" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="675" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="676" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="677" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="678" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="679" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+    <box frame="680" keyframe="0" outside="0" occluded="0" xtl="522.18" ytl="289.78" xbr="658.68" ybr="454.44" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">minimal</attribute>
+    </box>
+  </track>
+</annotations>

@@ -1,0 +1,1406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>62</id>
+      <size>366</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-19 19:05:18.623693+00:00</created>
+      <updated>2026-12-19 19:09:23.860100+00:00</updated>
+      <subset>Train</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>365</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>62</id>
+          <start>0</start>
+          <stop>365</stop>
+          <url>http://localhost:8080/api/jobs/62/dataset/export/api/jobs/62</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>marcer</username>
+        <email>ohidur36@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>marcer</username>
+        <email>ohidur36@gmail.com</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>patient</name>
+          <color>#ff0000</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>posture</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>standing
+sitting
+lying
+kneeling
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>movement</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>active
+minimal
+none
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>visibility</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>clear</default_value>
+              <values>clear
+partial
+poor</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>clip_state</name>
+          <color>#0000ff</color>
+          <type>tag</type>
+          <attributes>
+            <attribute>
+              <name>state</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>mobile</default_value>
+              <values>unclear
+mobile
+immobile</values>
+            </attribute>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>medium</default_value>
+              <values>high
+medium
+low</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-19 19:09:38.643655+00:00</dumped>
+    <original_size>
+      <width>1440</width>
+      <height>1080</height>
+    </original_size>
+  </meta>
+  <track id="0" label="patient" source="manual">
+    <box frame="106" keyframe="1" outside="0" occluded="0" xtl="0.00" ytl="675.32" xbr="247.66" ybr="947.23" z_order="0">
+      <attribute name="posture">sitting</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="107" keyframe="1" outside="0" occluded="0" xtl="163.40" ytl="615.32" xbr="439.10" ybr="942.10" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="108" keyframe="0" outside="0" occluded="0" xtl="182.04" ytl="609.19" xbr="453.66" ybr="935.97" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="109" keyframe="0" outside="0" occluded="0" xtl="200.68" ytl="603.06" xbr="468.22" ybr="929.84" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="110" keyframe="0" outside="0" occluded="0" xtl="219.32" ytl="596.94" xbr="482.78" ybr="923.72" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="111" keyframe="0" outside="0" occluded="0" xtl="237.96" ytl="590.81" xbr="497.33" ybr="917.59" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="112" keyframe="1" outside="0" occluded="0" xtl="256.60" ytl="584.68" xbr="511.89" ybr="911.46" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="113" keyframe="0" outside="0" occluded="0" xtl="288.51" ytl="564.26" xbr="543.81" ybr="891.04" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="114" keyframe="1" outside="0" occluded="0" xtl="320.42" ytl="543.83" xbr="575.72" ybr="870.61" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="115" keyframe="0" outside="0" occluded="0" xtl="344.25" ytl="536.17" xbr="594.45" ybr="859.54" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="116" keyframe="0" outside="0" occluded="0" xtl="368.08" ytl="528.51" xbr="613.17" ybr="848.47" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="117" keyframe="1" outside="0" occluded="0" xtl="391.92" ytl="520.85" xbr="631.90" ybr="837.40" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="118" keyframe="0" outside="0" occluded="0" xtl="446.17" ytl="497.87" xbr="675.95" ybr="800.40" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="119" keyframe="1" outside="0" occluded="0" xtl="500.42" ytl="474.89" xbr="720.00" ybr="763.40" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="120" keyframe="0" outside="0" occluded="0" xtl="508.85" ytl="470.04" xbr="728.43" ybr="758.55" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="121" keyframe="0" outside="0" occluded="0" xtl="517.28" ytl="465.19" xbr="736.85" ybr="753.70" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="122" keyframe="0" outside="0" occluded="0" xtl="525.70" ytl="460.34" xbr="745.28" ybr="748.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="123" keyframe="0" outside="0" occluded="0" xtl="534.13" ytl="455.49" xbr="753.70" ybr="744.00" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="124" keyframe="1" outside="0" occluded="0" xtl="542.55" ytl="450.64" xbr="762.13" ybr="739.15" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="125" keyframe="0" outside="0" occluded="0" xtl="555.32" ytl="447.66" xbr="774.89" ybr="736.17" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="126" keyframe="0" outside="0" occluded="0" xtl="568.08" ytl="444.68" xbr="787.66" ybr="733.19" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="127" keyframe="1" outside="0" occluded="0" xtl="580.85" ytl="441.70" xbr="800.42" ybr="730.21" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="128" keyframe="0" outside="0" occluded="0" xtl="597.87" ytl="438.30" xbr="817.45" ybr="726.80" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="129" keyframe="0" outside="0" occluded="0" xtl="614.89" ytl="434.89" xbr="834.47" ybr="723.40" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="130" keyframe="1" outside="0" occluded="0" xtl="631.91" ytl="431.49" xbr="851.49" ybr="720.00" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="131" keyframe="0" outside="0" occluded="0" xtl="662.56" ytl="412.98" xbr="824.04" ybr="663.20" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="132" keyframe="1" outside="0" occluded="0" xtl="693.20" ytl="394.47" xbr="796.60" ybr="606.40" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="133" keyframe="0" outside="0" occluded="0" xtl="703.67" ytl="391.66" xbr="807.07" ybr="603.59" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="134" keyframe="0" outside="0" occluded="0" xtl="714.14" ytl="388.85" xbr="817.54" ybr="600.78" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="135" keyframe="0" outside="0" occluded="0" xtl="724.60" ytl="386.04" xbr="828.00" ybr="597.97" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="136" keyframe="0" outside="0" occluded="0" xtl="735.07" ytl="383.23" xbr="838.47" ybr="595.17" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="137" keyframe="1" outside="0" occluded="0" xtl="745.54" ytl="380.43" xbr="848.94" ybr="592.36" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="138" keyframe="0" outside="0" occluded="0" xtl="749.37" ytl="380.43" xbr="852.77" ybr="592.36" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="139" keyframe="0" outside="0" occluded="0" xtl="753.20" ytl="380.43" xbr="856.60" ybr="592.36" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="140" keyframe="0" outside="0" occluded="0" xtl="757.03" ytl="380.43" xbr="860.43" ybr="592.36" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="141" keyframe="0" outside="0" occluded="0" xtl="760.86" ytl="380.43" xbr="864.26" ybr="592.36" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="142" keyframe="1" outside="0" occluded="0" xtl="764.69" ytl="380.43" xbr="868.09" ybr="592.36" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="143" keyframe="0" outside="0" occluded="0" xtl="782.56" ytl="377.23" xbr="885.96" ybr="589.17" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="144" keyframe="1" outside="0" occluded="0" xtl="800.43" ytl="374.04" xbr="903.83" ybr="585.98" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="145" keyframe="0" outside="0" occluded="0" xtl="808.09" ytl="359.36" xbr="911.49" ybr="571.29" z_order="0">
+      <attribute name="visibility">partial</attribute>
+      <attribute name="posture">sitting</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="146" keyframe="1" outside="0" occluded="0" xtl="815.75" ytl="344.68" xbr="919.15" ybr="556.61" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="147" keyframe="0" outside="0" occluded="0" xtl="814.32" ytl="341.81" xbr="917.72" ybr="553.74" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="148" keyframe="0" outside="0" occluded="0" xtl="812.88" ytl="338.94" xbr="916.28" ybr="550.87" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="149" keyframe="0" outside="0" occluded="0" xtl="811.45" ytl="336.06" xbr="914.85" ybr="548.00" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="150" keyframe="0" outside="0" occluded="0" xtl="810.01" ytl="333.19" xbr="913.41" ybr="545.12" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="151" keyframe="0" outside="0" occluded="0" xtl="808.57" ytl="330.32" xbr="911.97" ybr="542.25" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="152" keyframe="0" outside="0" occluded="0" xtl="807.14" ytl="327.45" xbr="910.54" ybr="539.38" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="153" keyframe="0" outside="0" occluded="0" xtl="805.70" ytl="324.57" xbr="909.10" ybr="536.51" z_order="0">
+      <attribute name="posture">unknown</attribute>
+      <attribute name="visibility">partial</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="154" keyframe="1" outside="0" occluded="0" xtl="804.26" ytl="321.70" xbr="907.66" ybr="533.63" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="155" keyframe="0" outside="0" occluded="0" xtl="796.61" ytl="314.47" xbr="900.01" ybr="526.40" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="156" keyframe="0" outside="0" occluded="0" xtl="788.95" ytl="307.23" xbr="892.35" ybr="519.17" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="157" keyframe="1" outside="0" occluded="0" xtl="781.29" ytl="300.00" xbr="884.69" ybr="511.93" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="158" keyframe="0" outside="0" occluded="0" xtl="769.16" ytl="296.81" xbr="872.56" ybr="508.74" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="159" keyframe="1" outside="0" occluded="0" xtl="757.03" ytl="293.62" xbr="860.43" ybr="505.55" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="160" keyframe="0" outside="0" occluded="0" xtl="749.05" ytl="295.69" xbr="852.45" ybr="507.62" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="161" keyframe="0" outside="0" occluded="0" xtl="741.07" ytl="297.77" xbr="844.47" ybr="509.70" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="162" keyframe="0" outside="0" occluded="0" xtl="733.09" ytl="299.84" xbr="836.49" ybr="511.77" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="163" keyframe="0" outside="0" occluded="0" xtl="725.12" ytl="301.92" xbr="828.52" ybr="513.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="164" keyframe="0" outside="0" occluded="0" xtl="717.14" ytl="303.99" xbr="820.54" ybr="515.92" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="165" keyframe="0" outside="0" occluded="0" xtl="709.16" ytl="306.06" xbr="812.56" ybr="518.00" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="166" keyframe="0" outside="0" occluded="0" xtl="701.18" ytl="308.14" xbr="804.58" ybr="520.07" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="167" keyframe="1" outside="0" occluded="0" xtl="693.20" ytl="310.21" xbr="796.60" ybr="522.15" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="168" keyframe="0" outside="0" occluded="0" xtl="660.01" ytl="301.92" xbr="820.85" ybr="513.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="169" keyframe="1" outside="0" occluded="0" xtl="626.82" ytl="293.62" xbr="845.10" ybr="505.55" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="170" keyframe="0" outside="0" occluded="0" xtl="621.42" ytl="294.89" xbr="843.54" ybr="506.83" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="171" keyframe="0" outside="0" occluded="0" xtl="616.03" ytl="296.17" xbr="841.98" ybr="508.10" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="172" keyframe="0" outside="0" occluded="0" xtl="610.64" ytl="297.45" xbr="840.42" ybr="509.38" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="173" keyframe="0" outside="0" occluded="0" xtl="605.24" ytl="298.72" xbr="838.86" ybr="510.66" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="174" keyframe="0" outside="0" occluded="0" xtl="599.85" ytl="300.00" xbr="837.30" ybr="511.93" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="175" keyframe="0" outside="0" occluded="0" xtl="594.46" ytl="301.28" xbr="835.74" ybr="513.21" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="176" keyframe="0" outside="0" occluded="0" xtl="589.06" ytl="302.55" xbr="834.18" ybr="514.49" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="177" keyframe="0" outside="0" occluded="0" xtl="583.67" ytl="303.83" xbr="832.62" ybr="515.76" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="178" keyframe="1" outside="0" occluded="0" xtl="578.28" ytl="305.11" xbr="831.06" ybr="517.04" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="179" keyframe="0" outside="0" occluded="0" xtl="565.08" ytl="314.04" xbr="817.87" ybr="525.97" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="180" keyframe="0" outside="0" occluded="0" xtl="551.89" ytl="322.98" xbr="804.67" ybr="534.91" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="181" keyframe="1" outside="0" occluded="0" xtl="538.70" ytl="331.92" xbr="791.48" ybr="543.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="182" keyframe="0" outside="0" occluded="0" xtl="539.34" ytl="335.74" xbr="792.12" ybr="547.68" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="183" keyframe="1" outside="0" occluded="0" xtl="539.98" ytl="339.57" xbr="792.76" ybr="551.51" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="184" keyframe="0" outside="0" occluded="0" xtl="537.74" ytl="343.40" xbr="790.53" ybr="555.34" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="185" keyframe="0" outside="0" occluded="0" xtl="535.51" ytl="347.23" xbr="788.29" ybr="559.17" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="186" keyframe="0" outside="0" occluded="0" xtl="533.28" ytl="351.06" xbr="786.06" ybr="563.00" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="187" keyframe="1" outside="0" occluded="0" xtl="531.04" ytl="354.89" xbr="783.82" ybr="566.82" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="188" keyframe="0" outside="0" occluded="0" xtl="528.81" ytl="359.36" xbr="781.59" ybr="571.29" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="189" keyframe="0" outside="0" occluded="0" xtl="526.57" ytl="363.83" xbr="779.36" ybr="575.76" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="190" keyframe="0" outside="0" occluded="0" xtl="524.34" ytl="368.30" xbr="777.12" ybr="580.23" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="191" keyframe="1" outside="0" occluded="0" xtl="522.11" ytl="372.77" xbr="774.89" ybr="584.70" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="192" keyframe="0" outside="0" occluded="0" xtl="519.13" ytl="379.15" xbr="771.91" ybr="591.08" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="193" keyframe="0" outside="0" occluded="0" xtl="516.15" ytl="385.53" xbr="768.93" ybr="597.46" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="194" keyframe="1" outside="0" occluded="0" xtl="513.17" ytl="391.91" xbr="765.95" ybr="603.85" z_order="0">
+      <attribute name="visibility">clear</attribute>
+      <attribute name="posture">unknown</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="195" keyframe="1" outside="0" occluded="0" xtl="513.17" ytl="487.68" xbr="765.95" ybr="605.12" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="196" keyframe="0" outside="0" occluded="0" xtl="512.74" ytl="484.70" xbr="765.53" ybr="602.14" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="197" keyframe="0" outside="0" occluded="0" xtl="512.32" ytl="481.72" xbr="765.10" ybr="599.17" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="198" keyframe="0" outside="0" occluded="0" xtl="511.89" ytl="478.74" xbr="764.67" ybr="596.19" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="199" keyframe="0" outside="0" occluded="0" xtl="511.47" ytl="475.76" xbr="764.25" ybr="593.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="200" keyframe="0" outside="0" occluded="0" xtl="511.04" ytl="472.78" xbr="763.82" ybr="590.23" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="201" keyframe="0" outside="0" occluded="0" xtl="510.62" ytl="469.80" xbr="763.40" ybr="587.25" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="202" keyframe="0" outside="0" occluded="0" xtl="510.19" ytl="466.83" xbr="762.97" ybr="584.27" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="203" keyframe="0" outside="0" occluded="0" xtl="509.77" ytl="463.85" xbr="762.55" ybr="581.29" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="204" keyframe="1" outside="0" occluded="0" xtl="509.34" ytl="460.87" xbr="762.12" ybr="578.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="205" keyframe="0" outside="0" occluded="0" xtl="508.06" ytl="460.44" xbr="760.84" ybr="577.89" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="206" keyframe="0" outside="0" occluded="0" xtl="506.79" ytl="460.02" xbr="759.57" ybr="577.46" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="207" keyframe="1" outside="0" occluded="0" xtl="505.51" ytl="459.59" xbr="758.29" ybr="577.04" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="208" keyframe="0" outside="0" occluded="0" xtl="503.28" ytl="459.91" xbr="756.06" ybr="577.36" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="209" keyframe="0" outside="0" occluded="0" xtl="501.04" ytl="460.23" xbr="753.82" ybr="577.68" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="210" keyframe="0" outside="0" occluded="0" xtl="498.81" ytl="460.55" xbr="751.59" ybr="578.00" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="211" keyframe="1" outside="0" occluded="0" xtl="496.57" ytl="460.87" xbr="749.35" ybr="578.31" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="212" keyframe="0" outside="0" occluded="0" xtl="497.72" ytl="461.12" xbr="750.50" ybr="578.57" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="213" keyframe="0" outside="0" occluded="0" xtl="498.87" ytl="461.38" xbr="751.65" ybr="578.82" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="214" keyframe="0" outside="0" occluded="0" xtl="500.02" ytl="461.63" xbr="752.80" ybr="579.08" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="215" keyframe="0" outside="0" occluded="0" xtl="501.17" ytl="461.89" xbr="753.95" ybr="579.34" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="216" keyframe="0" outside="0" occluded="0" xtl="502.32" ytl="462.14" xbr="755.10" ybr="579.59" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="217" keyframe="0" outside="0" occluded="0" xtl="503.47" ytl="462.40" xbr="756.25" ybr="579.85" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="218" keyframe="0" outside="0" occluded="0" xtl="504.62" ytl="462.66" xbr="757.40" ybr="580.10" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="219" keyframe="0" outside="0" occluded="0" xtl="505.76" ytl="462.91" xbr="758.55" ybr="580.36" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="220" keyframe="0" outside="0" occluded="0" xtl="506.91" ytl="463.17" xbr="759.69" ybr="580.61" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="221" keyframe="1" outside="0" occluded="0" xtl="508.06" ytl="463.42" xbr="760.84" ybr="580.87" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="222" keyframe="0" outside="0" occluded="0" xtl="513.49" ytl="463.10" xbr="766.27" ybr="580.55" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="223" keyframe="0" outside="0" occluded="0" xtl="518.91" ytl="462.78" xbr="771.69" ybr="580.23" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="224" keyframe="0" outside="0" occluded="0" xtl="524.34" ytl="462.46" xbr="777.12" ybr="579.91" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="225" keyframe="1" outside="0" occluded="0" xtl="529.76" ytl="462.14" xbr="782.55" ybr="579.59" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="226" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="472.36" xbr="751.27" ybr="571.28" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="227" keyframe="1" outside="0" occluded="0" xtl="529.76" ytl="482.58" xbr="720.00" ybr="562.98" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="228" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="482.46" xbr="720.00" ybr="562.86" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="229" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="482.34" xbr="720.00" ybr="562.74" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="230" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="482.23" xbr="720.00" ybr="562.63" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="231" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="482.11" xbr="720.00" ybr="562.51" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="232" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="482.00" xbr="720.00" ybr="562.40" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="233" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="481.88" xbr="720.00" ybr="562.28" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="234" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="481.76" xbr="720.00" ybr="562.16" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="235" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="481.65" xbr="720.00" ybr="562.05" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="236" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="481.53" xbr="720.00" ybr="561.93" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="237" keyframe="0" outside="0" occluded="0" xtl="529.76" ytl="481.42" xbr="720.00" ybr="561.82" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="238" keyframe="1" outside="0" occluded="0" xtl="529.76" ytl="481.30" xbr="720.00" ybr="561.70" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="239" keyframe="0" outside="0" occluded="0" xtl="529.45" ytl="478.43" xbr="719.68" ybr="558.83" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="240" keyframe="0" outside="0" occluded="0" xtl="529.13" ytl="475.56" xbr="719.36" ybr="555.96" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="241" keyframe="0" outside="0" occluded="0" xtl="528.81" ytl="472.68" xbr="719.04" ybr="553.08" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="242" keyframe="1" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="718.72" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="243" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="708.52" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="244" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="698.31" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="245" keyframe="1" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="246" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="247" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="248" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="249" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="250" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="251" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="252" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="253" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="254" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="255" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="256" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="257" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="258" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="259" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="260" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="261" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="262" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="263" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="264" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="265" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="266" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="267" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="268" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="269" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="270" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="271" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="272" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="273" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="274" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="275" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="276" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="277" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="278" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="279" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="280" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="281" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="282" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="283" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="284" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="285" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="286" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="287" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="288" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="289" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="290" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="291" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="292" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+      <attribute name="movement">unknown</attribute>
+    </box>
+    <box frame="293" keyframe="1" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="294" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="295" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="296" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="297" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="298" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="299" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="300" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="301" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="302" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="303" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="304" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="305" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="306" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="307" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="308" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="309" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="310" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="311" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="312" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="313" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="314" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="315" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="316" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="317" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="318" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="319" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="320" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="321" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="322" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="323" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="324" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="325" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="326" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="327" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="328" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="329" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="330" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="331" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="332" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="333" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="334" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="335" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="336" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="337" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="338" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="339" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="340" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="341" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="342" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="343" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="344" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="345" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="346" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="347" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="348" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="349" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="350" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="351" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="352" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="353" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="354" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="355" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="356" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="357" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="358" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="359" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="360" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="361" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="362" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="363" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="364" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+    <box frame="365" keyframe="0" outside="0" occluded="0" xtl="528.49" ytl="469.81" xbr="688.10" ybr="550.21" z_order="0">
+      <attribute name="movement">none</attribute>
+      <attribute name="posture">lying</attribute>
+      <attribute name="visibility">clear</attribute>
+    </box>
+  </track>
+</annotations>
